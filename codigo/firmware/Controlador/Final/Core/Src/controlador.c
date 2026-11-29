@@ -100,10 +100,10 @@ int Controlador_init(uint8_t bancos, uint8_t celdas){
 	    celdas == 0 || celdas > CELDAS_POR_BANCO) {
 	    return 1;
 	}
+	if (ctrl.estado == ACTIVO || ctrl.estado == PRUEBA) return 1;
 	if (ctrl.cant_bancos != 0) {
 	    Controlador_EnviarCeros();
 	}
-	if ((ctrl.estado == ACTIVO || ctrl.estado == PRUEBA)) return 1;
     Llave_Init();
     periodo_ms = contador = fase = 0;
     ctrl = (controlador_t){0};

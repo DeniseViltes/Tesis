@@ -427,16 +427,18 @@ class Panel(W.QMainWindow):
         self.buffer += data
         if len(self.buffer) > 65536:
             raise RuntimeError('Respuesta demasiado grande o sin terminadores de línea')
-        while b'\n' in self.buffer:
+        while self.buffer:
+            # El prompt puede llegar junto con un aviso asíncrono.
+            if self.buffer.startswith(b'>'):
+                self.buffer = self.buffer[1:].lstrip(b' ')
+                self.pending = None
+                continue
+            if b'\n' not in self.buffer:
+                break
             raw, self.buffer = self.buffer.split(b'\n', 1)
             line = raw.decode('utf-8', errors='replace').strip('\r')
             self.log('RX  ' + line)
             self.parse_line(line)
-        # La CLI no termina el prompt con salto de línea. Esperar al prompt
-        # serializa comandos y evita sobrescribir su único buffer de recepción.
-        if self.buffer.strip() == b'>':
-            self.buffer = b''
-            self.pending = None
 
     def tick(self):
         now = time.monotonic()
