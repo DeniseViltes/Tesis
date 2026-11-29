@@ -6,7 +6,9 @@ Trabajo Profesional de Ingeniería Electrónica · Facultad de Ingeniería, Univ
 **Tutora** · Dra. Cecilia G. Galarza  
 **Cotutor** · Ing. Juan Zuloaga
 
-[Informe completo (PDF)](docs/Informe.pdf) · [Póster IEEE URUCON 2026](docs/posters%20y%20carteleria/Urocon/Poster_Urocon.pdf)
+
+[Informe completo (PDF)](Informe.pdf) · [Póster IEEE URUCON 2026](docs/posters%20y%20carteleria/Urucon/Poster_Urucon.pdf)
+
 
 ## Sobre el proyecto
 
