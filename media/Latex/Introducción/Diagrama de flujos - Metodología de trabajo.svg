@@ -9,7 +9,7 @@
    id="svg1"
    inkscape:version="1.4 (86a8ad7, 2024-10-11)"
    sodipodi:docname="Diagrama de flujos - Metodología de trabajo.svg"
-   inkscape:export-filename="C:\Users\---\Downloads\Página 3.png"
+   inkscape:export-filename="..\..\presentación\Figuras\Diagrama de flujos global - Metodología de trabajo.png"
    inkscape:export-xdpi="1000"
    inkscape:export-ydpi="1000"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -29,8 +29,8 @@
      inkscape:document-units="mm"
      showguides="false"
      inkscape:zoom="0.44167308"
-     inkscape:cx="4.5282361"
-     inkscape:cy="2009.4048"
+     inkscape:cx="153.96003"
+     inkscape:cy="1941.4812"
      inkscape:window-width="1366"
      inkscape:window-height="705"
      inkscape:window-x="-8"
@@ -859,23 +859,23 @@
        transform="translate(-20.911581,-2.7866526)"><tspan
          x="126.6549"
          y="27.618752"
-         id="tspan9"><tspan
+         id="tspan17"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan5">Diseño del
+           id="tspan13">Diseño del
 </tspan></tspan><tspan
          x="126.6549"
          y="31.587502"
-         id="tspan94"><tspan
+         id="tspan47"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan92">esquemático</tspan><tspan
+           id="tspan38">esquemático</tspan><tspan
            style="fill:#000000;stroke:none"
-           id="tspan93">
+           id="tspan46">
 </tspan></tspan><tspan
          x="126.6549"
          y="35.556252"
-         id="tspan96"><tspan
+         id="tspan49"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan95">del módulo</tspan></tspan></text>
+           id="tspan48">del módulo</tspan></tspan></text>
     <text
        xml:space="preserve"
        transform="scale(0.26458333)"
@@ -1361,23 +1361,23 @@
        transform="translate(264.60839,-4.0656489)"><tspan
          x="126.6549"
          y="27.618752"
-         id="tspan98"><tspan
+         id="tspan51"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan97">Diseño del
+           id="tspan50">Diseño del
 </tspan></tspan><tspan
          x="126.6549"
          y="31.587502"
-         id="tspan101"><tspan
+         id="tspan54"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan99">esquemático</tspan><tspan
+           id="tspan52">esquemático</tspan><tspan
            style="fill:#000000;stroke:none"
-           id="tspan100">
+           id="tspan53">
 </tspan></tspan><tspan
          x="126.6549"
          y="35.556252"
-         id="tspan103"><tspan
+         id="tspan56"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan102">del módulo</tspan></tspan></text>
+           id="tspan55">del módulo</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:43.3098;display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.254"
@@ -1387,21 +1387,21 @@
        transform="translate(540.05004,5.8769357)"><tspan
          x="126.6549"
          y="27.618752"
-         id="tspan105"><tspan
+         id="tspan58"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan104">Identificación
+           id="tspan57">Identificación
 </tspan></tspan><tspan
          x="126.6549"
          y="31.587502"
-         id="tspan107"><tspan
+         id="tspan60"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan106">de bloques
+           id="tspan59">de bloques
 </tspan></tspan><tspan
          x="126.6549"
          y="35.556252"
-         id="tspan109"><tspan
+         id="tspan62"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan108">funcionales</tspan></tspan></text>
+           id="tspan61">funcionales</tspan></tspan></text>
     <use
        xlink:href="#FlowSymbols.svg:Process"
        style="fill:#b6b7d6;fill-opacity:1;stroke:#000000"
@@ -1416,21 +1416,21 @@
        transform="translate(540.02601,36.734161)"><tspan
          x="126.6549"
          y="27.618752"
-         id="tspan111"><tspan
+         id="tspan70"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan110">Implementación
+           id="tspan63">Implementación
 </tspan></tspan><tspan
          x="126.6549"
          y="31.587502"
-         id="tspan113"><tspan
+         id="tspan72"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan112">de uno de
+           id="tspan71">de uno de
 </tspan></tspan><tspan
          x="126.6549"
          y="35.556252"
-         id="tspan115"><tspan
+         id="tspan74"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan114">los bloques</tspan></tspan></text>
+           id="tspan73">los bloques</tspan></tspan></text>
     <use
        xlink:href="#FlowSymbols.svg:Process"
        style="fill:#b6b7d6;fill-opacity:1;stroke:#000000"
@@ -1446,23 +1446,23 @@
        transform="translate(540.07949,67.749517)"><tspan
          x="126.6549"
          y="27.618752"
-         id="tspan118"><tspan
+         id="tspan77"><tspan
            style="font-style:italic"
-           id="tspan116">Testeo </tspan><tspan
+           id="tspan75">Testeo </tspan><tspan
            style="fill:#000000;stroke:none"
-           id="tspan117">de
+           id="tspan76">de
 </tspan></tspan><tspan
          x="126.6549"
          y="31.587502"
-         id="tspan120"><tspan
+         id="tspan79"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan119">funcionamiento
+           id="tspan78">funcionamiento
 </tspan></tspan><tspan
          x="126.6549"
          y="35.556252"
-         id="tspan122"><tspan
+         id="tspan82"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan121">del bloque</tspan></tspan></text>
+           id="tspan81">del bloque</tspan></tspan></text>
     <use
        xlink:href="#FlowSymbols.svg:Process"
        style="fill:#b6b7d6;fill-opacity:1;stroke:#000000"
@@ -2210,7 +2210,7 @@
          y="128.53561">No</tspan></text>
     <use
        xlink:href="#FlowSymbols.svg:Decision"
-       style="fill:#2f6f73;fill-opacity:0.59607846;stroke:#000000"
+       style="fill:#dde3c2;fill-opacity:1;stroke:#000000"
        id="use1-2-23"
        transform="matrix(0.29084484,0,0,0.29273768,59.556882,519.5026)"
        inkscape:export-filename="C:\Users\---\Downloads\Diagrama de flujos global - Metodología de trabajo.png"
@@ -2223,7 +2223,7 @@
        transform="matrix(0.26458333,0,0,0.26458333,-101.11949,460.28223)" />
     <use
        xlink:href="#FlowSymbols.svg:Decision"
-       style="fill:#2f6f73;fill-opacity:0.59607846;stroke:#000000"
+       style="fill:#dde3c2;fill-opacity:1;stroke:#000000"
        id="use1-4-1"
        transform="matrix(0.27167192,0,0,0.29637844,-20.426151,457.83658)" />
     <use
@@ -2240,23 +2240,23 @@
        transform="translate(-207.18733,449.72059)"><tspan
          x="126.6549"
          y="27.618752"
-         id="tspan124"><tspan
+         id="tspan84"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan123">Diseño del
+           id="tspan83">Diseño del
 </tspan></tspan><tspan
          x="126.6549"
-         y="31.499301"
-         id="tspan127"><tspan
+         y="31.499305"
+         id="tspan89"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan125">esquemático</tspan><tspan
+           id="tspan85">esquemático</tspan><tspan
            style="fill:#000000;stroke:none"
-           id="tspan126">
+           id="tspan86">
 </tspan></tspan><tspan
          x="126.6549"
-         y="35.379851"
-         id="tspan129"><tspan
+         y="35.379859"
+         id="tspan91"><tspan
            style="fill:#000000;stroke:none"
-           id="tspan128">del módulo</tspan></tspan></text>
+           id="tspan90">del módulo</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-size:3.10444401px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;stroke:#000000;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
@@ -2344,7 +2344,7 @@
        transform="matrix(0.26458333,0,0,0.26458333,102.72621,461.06744)" />
     <use
        xlink:href="#FlowSymbols.svg:Decision"
-       style="fill:#2f6f73;fill-opacity:0.59607846;stroke:#000000"
+       style="fill:#dde3c2;fill-opacity:1;stroke:#000000"
        id="use1-34-3"
        transform="matrix(0.2752612,0,0,0.29462155,60.753503,489.04234)" />
     <text
@@ -2381,28 +2381,28 @@
          id="tspan27-6">el circuito</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
-       x="82.374161"
+       style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="81.315826"
        y="507.34402"
        id="text13-7-06"><tspan
          sodipodi:role="line"
-         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
-         x="82.374161"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="81.315826"
          y="507.34402"
          id="tspan15-4-6">¿El circuito</tspan><tspan
          sodipodi:role="line"
-         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
-         x="82.374161"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="81.315826"
          y="511.22458"
          id="tspan14-2-1">responde como</tspan><tspan
          sodipodi:role="line"
-         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
-         x="82.374161"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="81.315826"
          y="515.1051"
          id="tspan16-7-8">la simulación?</tspan></text>
     <use
        xlink:href="#FlowSymbols.svg:Decision"
-       style="fill:#2f6f73;fill-opacity:0.59607846;stroke:#000000"
+       style="fill:#dde3c2;fill-opacity:1;stroke:#000000"
        id="use1-34-8-4"
        transform="matrix(0.28582396,0,0,0.29288012,19.363545,519.26049)" />
     <text
