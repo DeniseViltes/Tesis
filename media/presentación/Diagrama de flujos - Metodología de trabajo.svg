@@ -1,0 +1,2671 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="Diagrama de flujos - Metodología de trabajo.svg"
+   inkscape:export-filename="..\..\presentación\Figuras\Diagrama de flujos global - Metodología de trabajo.png"
+   inkscape:export-xdpi="1000"
+   inkscape:export-ydpi="1000"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#535353"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#ffffff"
+     inkscape:document-units="mm"
+     showguides="false"
+     inkscape:zoom="0.44167308"
+     inkscape:cx="153.96003"
+     inkscape:cy="1941.4812"
+     inkscape:window-width="1366"
+     inkscape:window-height="705"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showgrid="false">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="210"
+       height="297"
+       id="page2"
+       margin="0"
+       bleed="0" />
+    <inkscape:page
+       x="271.19998"
+       y="-3.0079644e-14"
+       width="210"
+       height="297"
+       id="page3"
+       margin="0"
+       bleed="0" />
+    <inkscape:page
+       x="560.96161"
+       y="-6.0159289e-14"
+       width="210"
+       height="297"
+       id="page30"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="marker69"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path69" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker64"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path64" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker63"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path63" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker62"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path62" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker61"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path61" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker60"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path60" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker59"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         d="M -1.4,-2.8 6.3,0 -1.4,2.8 C 0,1.169 0,-1.162 -1.4,-2.8 Z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none;stroke-width:0.7"
+         id="path59" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker58"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path58" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker57"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path57" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker43"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path43" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker42"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path42" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker41"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path41" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="ConcaveTriangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path7" />
+    </marker>
+    <rect
+       x="251.88502"
+       y="161.15353"
+       width="45.567521"
+       height="35.240003"
+       id="rect8" />
+    <rect
+       x="276.25891"
+       y="108.08895"
+       width="0.32765627"
+       height="37.296875"
+       id="rect5" />
+    <symbol
+       id="FlowSymbols.svg:Process">
+      <title
+         id="title2">Process</title>
+      <desc
+         id="desc2">Any processing function.</desc>
+      <rect
+         x="15"
+         y="35"
+         width="120"
+         height="80"
+         style="stroke-width:2"
+         id="rect2" />
+    </symbol>
+    <symbol
+       id="FlowSymbols.svg:Decision">
+      <title
+         id="title8">Decision</title>
+      <desc
+         id="desc8">A decision or switching type operation.</desc>
+      <path
+         d="M 15,75 75,35 135,75 75,115 Z"
+         style="stroke-width:2"
+         id="path8" />
+    </symbol>
+    <marker
+       style="overflow:visible"
+       id="marker69-4"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path69-8" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker42-8"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path42-2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="ConcaveTriangle-4"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path7-5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker41-5"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path41-1" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker43-7"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path43-1" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker57-2"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path57-7" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker60-4"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path60-2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker59-3"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path59-2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker64-2"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path64-1" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker61-6"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path61-8" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker62-5"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path62-7" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker63-6"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path63-1" />
+    </marker>
+    <symbol
+       id="FlowSymbols.svg:InputOutput">
+      <title
+         id="title3">Input/Output</title>
+      <desc
+         id="desc3">General input/output functions.</desc>
+      <path
+         d="m 35,35 h 100 l -20,80 H 15 Z"
+         style="stroke-width:2"
+         id="path3" />
+    </symbol>
+    <marker
+       style="overflow:visible"
+       id="marker45-5"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-5-6"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9-6" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-5-6-2"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9-6-5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-5-6-2-3"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9-6-5-5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-5-6-2-3-4"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9-6-5-5-0" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-5-6-2-3-41"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9-6-5-5-4" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-5-6-2-3-0-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9-6-5-5-7-0" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-5-6-2-3-41-4"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9-6-5-5-4-8" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-5-6-2-3-0-1-5"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9-6-5-5-7-0-3" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker45-5-6-2-3-0-1-8"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Concave triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 9,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         id="path45-9-6-5-5-7-0-0" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#7a7bb4;fill-opacity:1;stroke:#000000;stroke-width:0.999996;stroke-dasharray:none;stroke-opacity:1"
+       id="rect4"
+       width="121.84216"
+       height="228.72704"
+       x="617.6651"
+       y="11.250307" />
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ff8276;stroke:#000000;fill-opacity:1"
+       id="use1-2"
+       transform="matrix(0.26458333,0,0,0.26458333,85.15625,216.75556)"
+       inkscape:export-filename="Diagrama de flujos global - Metodología de trabajo.png"
+       inkscape:export-xdpi="1000"
+       inkscape:export-ydpi="1000" />
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;stroke:#000000;fill-opacity:1"
+       id="use1"
+       transform="matrix(0.26458333,0,0,0.26458333,85.15625,7.775001)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ff8276;stroke:#000000;fill-opacity:1"
+       id="use1-4"
+       transform="matrix(0.26458333,0,0,0.26458333,85.156255,65.043123)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;stroke:#000000;fill-opacity:1"
+       id="use1-5"
+       transform="matrix(0.26458333,0,0,0.26458333,85.15625,36.382359)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:43.3098;display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.254"
+       x="126.6549"
+       y="27.618752"
+       id="text2"
+       transform="translate(-20.911581,-2.7866526)"><tspan
+         x="126.6549"
+         y="27.618752"
+         id="tspan17"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan13">Diseño del
+</tspan></tspan><tspan
+         x="126.6549"
+         y="31.587502"
+         id="tspan47"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan38">esquemático</tspan><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan46">
+</tspan></tspan><tspan
+         x="126.6549"
+         y="35.556252"
+         id="tspan49"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan48">del módulo</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text5"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect5);display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.96" />
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text8"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8);display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.96" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;stroke:#000000;stroke-width:0.254"
+       x="105.04108"
+       y="55.128502"
+       id="text10"><tspan
+         sodipodi:role="line"
+         id="tspan10"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="105.04108"
+         y="55.128502">Simulaciones del</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="105.04108"
+         y="59.097252"
+         id="tspan11">esquemático</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#ffffff;stroke:#000000;stroke-width:0.254"
+       x="105"
+       y="93.372147"
+       id="text12"><tspan
+         sodipodi:role="line"
+         id="tspan12"
+         style="stroke-width:0.254"
+         x="105"
+         y="93.372147" /></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;stroke:#000000;fill-opacity:1"
+       id="use1-3"
+       transform="matrix(0.26458333,0,0,0.26458333,85.156255,95.396288)" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="104.94557"
+       y="83.076218"
+       id="text13"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="104.94557"
+         y="83.076218"
+         id="tspan15">¿La simulación</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="104.94557"
+         y="86.603996"
+         id="tspan14">responde como</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="104.94557"
+         y="90.131767"
+         id="tspan16">se espera?</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.265873;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker69)"
+       d="M 73.630523,84.867524 73.848416,29.135657"
+       id="path18"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.268495px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 73.503004,84.886881 15.621999,-1.1e-5"
+       id="path19"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.269181px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker42)"
+       d="m 73.823298,27.617777 13.46194,9.26e-4"
+       id="path20"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="79.090866"
+       y="83.712601"
+       id="text20"><tspan
+         sodipodi:role="line"
+         id="tspan20"
+         style="stroke-width:0.254"
+         x="79.090866"
+         y="83.712601">No</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.234858px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#ConcaveTriangle)"
+       d="m 105,38.202084 v 5.862732"
+       id="path21"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.234172px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker41)"
+       d="M 105,66.809442 V 72.67983"
+       id="path22"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="92.867409"
+       y="116.47097"
+       id="text22"><tspan
+         sodipodi:role="line"
+         id="tspan22"
+         style="stroke-width:0.254"
+         x="92.867409"
+         y="116.47097">Diseño del PCB</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.238302px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker43)"
+       d="m 105,95.470204 v 7.452166"
+       id="path23"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="105.69505"
+       y="100.02159"
+       id="text23"><tspan
+         sodipodi:role="line"
+         id="tspan23"
+         style="stroke-width:0.254"
+         x="105.69505"
+         y="100.02159">Si</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;stroke:#000000;fill-opacity:1"
+       id="use1-7"
+       transform="matrix(0.26458333,0,0,0.26458333,85.15625,125.69605)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;stroke:#000000;fill-opacity:1"
+       id="use1-9"
+       transform="matrix(0.26458333,0,0,0.26458333,85.15625,155.99581)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ff8276;stroke:#000000;fill-opacity:1"
+       id="use1-34"
+       transform="matrix(0.26458333,0,0,0.26458333,85.15625,186.34898)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="105.1633"
+       y="144.83054"
+       id="text24"><tspan
+         sodipodi:role="line"
+         id="tspan24"
+         style="stroke-width:0.254"
+         x="105.1633"
+         y="144.83054">Implementación</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="105.1633"
+         y="148.79929"
+         id="tspan25">del circuito</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="104.92249"
+       y="175.03728"
+       id="text26"><tspan
+         sodipodi:role="line"
+         id="tspan26"
+         style="stroke-width:0.254"
+         x="104.92249"
+         y="175.03728">Mediciones sobre</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="104.92249"
+         y="179.00603"
+         id="tspan27">el circuito</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="104.94556"
+       y="202.71088"
+       id="text13-7"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="104.94556"
+         y="202.71088"
+         id="tspan15-4">¿El circuito</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="104.94556"
+         y="206.23865"
+         id="tspan14-2">responde como</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="104.94556"
+         y="209.76643"
+         id="tspan16-7">la simulación?</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ff8276;stroke:#000000;fill-opacity:1"
+       id="use1-34-8"
+       transform="matrix(0.26458333,0,0,0.26458333,37.554379,216.75556)" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="57.442226"
+       y="233.85977"
+       id="text13-7-2"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="57.442226"
+         y="233.85977"
+         id="tspan16-7-3">¿El problema</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="57.442226"
+         y="237.38754"
+         id="tspan40">se identifica</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="57.442226"
+         y="240.91533"
+         id="tspan41">y soluciona?</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="104.95659"
+       y="233.37228"
+       id="text13-7-0"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="104.95659"
+         y="233.37228"
+         id="tspan16-7-0">¿Es el último</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="104.95659"
+         y="236.90005"
+         id="tspan31">módulo a</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="104.95659"
+         y="240.42784"
+         id="tspan32">implementar?</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;stroke:#000000;fill-opacity:1"
+       id="use1-6"
+       transform="matrix(0.26458333,0,0,0.26458333,132.54572,216.75557)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="152.29935"
+       y="235.80478"
+       id="text28"><tspan
+         sodipodi:role="line"
+         id="tspan28"
+         style="stroke-width:0.254"
+         x="152.29935"
+         y="235.80478">Mediciones finales</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="152.29935"
+         y="239.77353"
+         id="tspan29">del sistema</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;stroke:#000000;fill-opacity:1"
+       id="use1-44"
+       transform="matrix(0.26458333,0,0,0.26458333,85.15625,247.10873)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="105.03333"
+       y="264.16583"
+       id="text33"><tspan
+         sodipodi:role="line"
+         id="tspan33"
+         style="stroke-width:0.254"
+         x="105.03333"
+         y="264.16583">Se procede con</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="105.03333"
+         y="268.13458"
+         id="tspan34">el siguiente</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="105.03333"
+         y="272.10333"
+         id="tspan35">módulo</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;stroke:#000000;fill-opacity:1"
+       id="use1-49"
+       transform="matrix(0.26458333,0,0,0.26458333,37.554379,186.34898)"
+       inkscape:connector-avoid="true" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="57.488045"
+       y="205.39046"
+       id="text36"><tspan
+         sodipodi:role="line"
+         id="tspan36"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';stroke-width:0.254"
+         x="57.488045"
+         y="205.39046">Troubleshooting</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="57.488045"
+         y="209.35921"
+         id="tspan37">del circuito</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.23976px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45)"
+       d="m 105,125.82337 v 7.49974"
+       id="path44"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.23976px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker57)"
+       d="m 105,156.12313 v 7.49974"
+       id="path46"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.239169px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker58)"
+       d="m 105,186.42289 v 7.50648"
+       id="path47"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.2393px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker60)"
+       d="m 105,216.77606 v 7.5584"
+       id="path48"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.250699px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="M 89.124998,206.19273 H 74.893085"
+       id="path49"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.2393px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker64)"
+       d="m 57.398128,216.77606 v 7.5584"
+       id="path50"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.267041px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker61)"
+       d="m 120.97948,236.59931 13.70521,1e-5"
+       id="path51"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.239888px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker62)"
+       d="m 105,247.18264 v 7.55168"
+       id="path52"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.249572px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker63)"
+       d="m 73.273128,236.59931 h 14.10419"
+       id="path53"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.266514px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 41.523218,236.59934 -8.805599,0.10063"
+       id="path54"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.264815px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 32.848446,236.83328 H 73.823239 V 27.617951"
+       id="path56"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="105.89999"
+       y="221.2672"
+       id="text64"><tspan
+         sodipodi:role="line"
+         id="tspan64"
+         style="stroke-width:0"
+         x="105.89999"
+         y="221.2672">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="126"
+       y="235.85866"
+       id="text65"><tspan
+         sodipodi:role="line"
+         id="tspan65"
+         style="stroke-width:0"
+         x="126"
+         y="235.85866">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="105.69432"
+       y="251.84999"
+       id="text66"><tspan
+         sodipodi:role="line"
+         id="tspan66"
+         style="stroke-width:0"
+         x="105.69432"
+         y="251.84999">No</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="79.011734"
+       y="205.06665"
+       id="text67"><tspan
+         sodipodi:role="line"
+         id="tspan67"
+         style="stroke-width:0"
+         x="79.011734"
+         y="205.06665">No</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="78.341003"
+       y="235.85866"
+       id="text68"><tspan
+         sodipodi:role="line"
+         id="tspan68"
+         style="stroke-width:0"
+         x="78.341003"
+         y="235.85866">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="35.954857"
+       y="235.70952"
+       id="text69"><tspan
+         sodipodi:role="line"
+         id="tspan69"
+         style="stroke-width:0"
+         x="35.954857"
+         y="235.70952">No</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ff8276;fill-opacity:1;stroke:#000000"
+       id="use1-2-2"
+       transform="matrix(0.26458333,0,0,0.26458333,370.67624,185.28907)"
+       inkscape:export-filename="use1-2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;fill-opacity:1;stroke:#000000"
+       id="use1-79"
+       transform="matrix(0.26458333,0,0,0.26458333,370.67622,6.4960051)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#b6b7d6;fill-opacity:1;stroke:#000000"
+       id="use1-79-8"
+       transform="matrix(0.26458333,0,0,0.26458333,646.11787,16.389755)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ff8276;fill-opacity:1;stroke:#000000"
+       id="use1-4-5"
+       transform="matrix(0.26458333,0,0,0.26458333,370.67622,63.764126)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;fill-opacity:1;stroke:#000000"
+       id="use1-5-4"
+       transform="matrix(0.26458333,0,0,0.26458333,370.67622,35.103363)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:43.3098;display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.254"
+       x="126.6549"
+       y="27.618752"
+       id="text2-3"
+       transform="translate(264.60839,-4.0656489)"><tspan
+         x="126.6549"
+         y="27.618752"
+         id="tspan51"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan50">Diseño del
+</tspan></tspan><tspan
+         x="126.6549"
+         y="31.587502"
+         id="tspan54"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan52">esquemático</tspan><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan53">
+</tspan></tspan><tspan
+         x="126.6549"
+         y="35.556252"
+         id="tspan56"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan55">del módulo</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:43.3098;display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.254"
+       x="126.6549"
+       y="27.618752"
+       id="text2-3-1"
+       transform="translate(540.05004,5.8769357)"><tspan
+         x="126.6549"
+         y="27.618752"
+         id="tspan58"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan57">Identificación
+</tspan></tspan><tspan
+         x="126.6549"
+         y="31.587502"
+         id="tspan60"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan59">de bloques
+</tspan></tspan><tspan
+         x="126.6549"
+         y="35.556252"
+         id="tspan62"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan61">funcionales</tspan></tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#b6b7d6;fill-opacity:1;stroke:#000000"
+       id="use1-79-8-7"
+       transform="matrix(0.26458333,0,0,0.26458333,646.11787,47.498128)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:43.3098;display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.254"
+       x="126.6549"
+       y="27.618752"
+       id="text2-3-1-6"
+       transform="translate(540.02601,36.734161)"><tspan
+         x="126.6549"
+         y="27.618752"
+         id="tspan70"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan63">Implementación
+</tspan></tspan><tspan
+         x="126.6549"
+         y="31.587502"
+         id="tspan72"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan71">de uno de
+</tspan></tspan><tspan
+         x="126.6549"
+         y="35.556252"
+         id="tspan74"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan73">los bloques</tspan></tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#b6b7d6;fill-opacity:1;stroke:#000000"
+       id="use1-79-8-7-2"
+       transform="matrix(0.26458333,0,0,0.26458333,646.11787,78.606501)"
+       inkscape:connector-avoid="true" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:43.3098;display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.254"
+       x="126.6549"
+       y="27.618752"
+       id="text2-3-1-6-1"
+       transform="translate(540.07949,67.749517)"><tspan
+         x="126.6549"
+         y="27.618752"
+         id="tspan77"><tspan
+           style="font-style:italic"
+           id="tspan75">Testeo </tspan><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan76">de
+</tspan></tspan><tspan
+         x="126.6549"
+         y="31.587502"
+         id="tspan79"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan78">funcionamiento
+</tspan></tspan><tspan
+         x="126.6549"
+         y="35.556252"
+         id="tspan82"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan81">del bloque</tspan></tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#b6b7d6;fill-opacity:1;stroke:#000000"
+       id="use1-79-8-7-2-4"
+       transform="matrix(0.26458333,0,0,0.26458333,646.11787,172.14525)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;stroke:#000000;stroke-width:0.254"
+       x="390.56104"
+       y="53.84951"
+       id="text10-2"><tspan
+         sodipodi:role="line"
+         id="tspan10-3"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.56104"
+         y="53.84951">Simulaciones del</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.56104"
+         y="57.81826"
+         id="tspan11-3">esquemático</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;fill-opacity:1;stroke:#000000"
+       id="use1-3-4"
+       transform="matrix(0.26458333,0,0,0.26458333,370.67622,94.117296)" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="390.46555"
+       y="81.797226"
+       id="text13-1"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.46555"
+         y="81.797226"
+         id="tspan15-1">¿La simulación</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.46555"
+         y="85.324997"
+         id="tspan14-3">responde como</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.46555"
+         y="88.852783"
+         id="tspan16-8">se espera?</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.265858;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker69-4)"
+       d="m 359.1499,83.586508 0.21849,-55.574549"
+       id="path18-7"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.268495px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 359.02297,83.607886 15.622,-10e-6"
+       id="path19-4"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.269181px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker42-8)"
+       d="m 359.34327,26.338781 13.46194,9.26e-4"
+       id="path20-2"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="364.61084"
+       y="82.433609"
+       id="text20-7"><tspan
+         sodipodi:role="line"
+         id="tspan20-7"
+         style="stroke-width:0.254"
+         x="364.61084"
+         y="82.433609">No</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.234858px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#ConcaveTriangle-4)"
+       d="m 390.51997,36.923088 v 5.862728"
+       id="path21-9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.234172px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker41-5)"
+       d="m 390.51997,65.530446 v 5.87039"
+       id="path22-3"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="378.38739"
+       y="115.19197"
+       id="text22-1"><tspan
+         sodipodi:role="line"
+         id="tspan22-9"
+         style="stroke-width:0.254"
+         x="378.38739"
+         y="115.19197">Diseño del PCB</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.238302px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker43-7)"
+       d="m 390.51997,94.191206 v 7.452174"
+       id="path23-8"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="391.21503"
+       y="98.742599"
+       id="text23-6"><tspan
+         sodipodi:role="line"
+         id="tspan23-5"
+         style="stroke-width:0.254"
+         x="391.21503"
+         y="98.742599">Si</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;fill-opacity:1;stroke:#000000"
+       id="use1-7-0"
+       transform="matrix(0.26458333,0,0,0.26458333,370.67622,124.41706)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ff8276;fill-opacity:1;stroke:#000000"
+       id="use1-34-86"
+       transform="matrix(0.26458333,0,0,0.26458333,370.67624,154.88249)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="390.45874"
+       y="141.2104"
+       id="text24-0"><tspan
+         sodipodi:role="line"
+         id="tspan24-2"
+         style="stroke-width:0.254"
+         x="390.45874"
+         y="141.2104">Implementación</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="390.45874"
+         y="145.17915"
+         id="tspan21">y mediciones de</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="390.45874"
+         y="149.1479"
+         id="tspan30">prueba del circuito</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="390.46555"
+       y="171.24437"
+       id="text13-7-09"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.46555"
+         y="171.24437"
+         id="tspan15-4-0">¿El circuito</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.46555"
+         y="174.77214"
+         id="tspan14-2-0">responde como</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.46555"
+         y="178.29993"
+         id="tspan16-7-6">la simulación?</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ff8276;fill-opacity:1;stroke:#000000"
+       id="use1-34-8-1"
+       transform="matrix(0.26458333,0,0,0.26458333,323.07437,185.28907)" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="342.96222"
+       y="202.39326"
+       id="text13-7-2-3"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="342.96222"
+         y="202.39326"
+         id="tspan16-7-3-8">¿El problema</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="342.96222"
+         y="205.92104"
+         id="tspan40-9">se identifica</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="342.96222"
+         y="209.44882"
+         id="tspan41-3">y soluciona?</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="390.47659"
+       y="201.90578"
+       id="text13-7-0-4"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.47659"
+         y="201.90578"
+         id="tspan16-7-0-4">¿Es el último</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.47659"
+         y="205.43355"
+         id="tspan31-6">módulo a</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="390.47659"
+         y="208.96133"
+         id="tspan32-0">implementar?</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;fill-opacity:1;stroke:#000000"
+       id="use1-6-6"
+       transform="matrix(0.26458333,0,0,0.26458333,418.06571,185.28908)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="437.81937"
+       y="204.33827"
+       id="text28-6"><tspan
+         sodipodi:role="line"
+         id="tspan28-1"
+         style="stroke-width:0.254"
+         x="437.81937"
+         y="204.33827">Mediciones finales</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="437.81937"
+         y="208.30702"
+         id="tspan29-8">del sistema</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;fill-opacity:1;stroke:#000000"
+       id="use1-44-4"
+       transform="matrix(0.26458333,0,0,0.26458333,370.67624,215.64224)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="390.55334"
+       y="232.69931"
+       id="text33-9"><tspan
+         sodipodi:role="line"
+         id="tspan33-6"
+         style="stroke-width:0.254"
+         x="390.55334"
+         y="232.69931">Se procede con</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="390.55334"
+         y="236.66806"
+         id="tspan34-3">el siguiente</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="390.55334"
+         y="240.63681"
+         id="tspan35-7">módulo</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#7a7bb4;fill-opacity:1;stroke:#000000"
+       id="use1-49-8"
+       transform="matrix(0.26458333,0,0,0.26458333,323.07437,154.88249)"
+       inkscape:connector-avoid="true" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="343.00806"
+       y="173.92397"
+       id="text36-8"><tspan
+         sodipodi:role="line"
+         id="tspan36-2"
+         style="stroke-width:0.254"
+         x="343.00806"
+         y="173.92397"><tspan
+   style="font-style:italic"
+   id="tspan38-9">Debuggeo</tspan> del</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254"
+         x="343.00806"
+         y="177.89272"
+         id="tspan37-1">circuito</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.23976px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-1)"
+       d="m 390.51997,124.54438 v 7.49974"
+       id="path44-3"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.23976px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker57-2)"
+       d="m 390.51997,154.84414 v 7.49974"
+       id="path46-5"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.2393px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker60-4)"
+       d="m 390.51999,185.30957 v 7.5584"
+       id="path48-8"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.250699px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59-3)"
+       d="M 374.64499,174.72624 H 360.41307"
+       id="path49-4"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.2393px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker64-2)"
+       d="m 342.91812,185.30957 v 7.5584"
+       id="path50-0"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.267041px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker61-6)"
+       d="m 406.49947,205.13282 13.70521,1e-5"
+       id="path51-7"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.239888px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker62-5)"
+       d="m 390.51999,215.71615 v 7.55168"
+       id="path52-6"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.249572px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker63-6)"
+       d="m 358.79312,205.13282 h 14.10419"
+       id="path53-3"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.268408px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 327.0433,205.13288 -8.93656,0.10057"
+       id="path54-6"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="391.41998"
+       y="189.8007"
+       id="text64-5"><tspan
+         sodipodi:role="line"
+         id="tspan64-4"
+         style="stroke-width:0"
+         x="391.41998"
+         y="189.8007">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="411.52002"
+       y="204.39217"
+       id="text65-2"><tspan
+         sodipodi:role="line"
+         id="tspan65-0"
+         style="stroke-width:0"
+         x="411.52002"
+         y="204.39217">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="391.21432"
+       y="220.3835"
+       id="text66-9"><tspan
+         sodipodi:role="line"
+         id="tspan66-7"
+         style="stroke-width:0"
+         x="391.21432"
+         y="220.3835">No</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="364.53174"
+       y="173.60014"
+       id="text67-3"><tspan
+         sodipodi:role="line"
+         id="tspan67-7"
+         style="stroke-width:0"
+         x="364.53174"
+         y="173.60014">No</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="363.86099"
+       y="204.39217"
+       id="text68-2"><tspan
+         sodipodi:role="line"
+         id="tspan68-6"
+         style="stroke-width:0"
+         x="363.86099"
+         y="204.39217">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="321.47485"
+       y="204.24303"
+       id="text69-0"><tspan
+         sodipodi:role="line"
+         id="tspan69-1"
+         style="stroke-width:0"
+         x="321.47485"
+         y="204.24303">No</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 318.23609,204.9996 v 0"
+       id="path1"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 318.2376,205.23348 h 41.10567 V 26.338781"
+       id="path2"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#ff8276;stroke-width:0.265999"
+       x="664.20001"
+       y="36.233501"
+       id="text3"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         style="stroke-width:0.266" /></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ffaba3;fill-opacity:1;stroke:#000000"
+       id="use1-2-2-1"
+       transform="matrix(0.26458333,0,0,0.26458333,646.11787,109.76828)"
+       inkscape:export-filename="use1-2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       inkscape:connector-avoid="true" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="665.96643"
+       y="125.68239"
+       id="text13-7-0-4-9"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="665.96643"
+         y="125.68239"
+         id="tspan32-0-3">¿El bloque</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="665.96643"
+         y="129.21016"
+         id="tspan6">responde</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="665.96643"
+         y="132.73795"
+         id="tspan7">correctamente?</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ffaba3;fill-opacity:1;stroke:#000000"
+       id="use1-2-2-1-5"
+       transform="matrix(0.26458333,0,0,0.26458333,646.11787,140.98347)"
+       inkscape:export-filename="use1-2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       inkscape:connector-avoid="true" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="665.95679"
+       y="158.43288"
+       id="text13-7-0-4-9-0"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="665.95679"
+         y="158.43288"
+         id="tspan7-0">¿Es el último</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="665.95679"
+         y="161.96065"
+         id="tspan18">bloque del</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="665.95679"
+         y="165.48843"
+         id="tspan19">módulo?</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#ffaba3;fill-opacity:1;stroke:#000000"
+       id="use1-2-2-1-5-8"
+       transform="matrix(0.26458333,0,0,0.26458333,646.42792,203.30703)"
+       inkscape:export-filename="use1-2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.82222px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="666.25171"
+       y="222.43764"
+       id="text13-7-0-4-9-0-2"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="666.25171"
+         y="222.43764"
+         id="tspan19-5">¿Las mediciones</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="666.25171"
+         y="225.96541"
+         id="tspan45">son correctas?</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:43.3098;display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.254"
+       x="126.6549"
+       y="27.618752"
+       id="text2-3-1-6-2"
+       transform="translate(540.026,177.12311)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:none;fill-opacity:1;stroke:none;stroke-width:0.265999"
+       x="665.96161"
+       y="191.989"
+       id="text4"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.266"
+         x="665.96161"
+         y="191.989">Pruebas</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.265999"
+       x="665.96008"
+       y="186.91411"
+       id="text6"><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.266"
+         x="665.96008"
+         y="186.91411">Pruebas de</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.266"
+         x="665.96008"
+         y="190.88286"
+         id="tspan42">funcionamiento</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.266"
+         x="665.96008"
+         y="194.85161"
+         id="tspan39">de todo el módulo</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.266"
+         x="665.96008"
+         y="198.82036"
+         id="tspan43">en su conjunto</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 650.08661,160.82722 V 67.209584 h -19.20602"
+       id="path67"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.241571px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 665.96161,46.816838 v 8.287587"
+       id="path68"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.241571px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 665.96161,77.925209 v 8.28759"
+       id="path70"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.241018px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 665.96161,109.03358 v 8.29396"
+       id="path71"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.24113px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 665.96161,140.19536 v 8.34607"
+       id="path72"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.241682px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 665.96161,171.41055 v 8.33973"
+       id="path73"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.263361px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 665.89182,202.68252 h 0.37983 v 8.08339"
+       id="path74"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <use
+       xlink:href="#FlowSymbols.svg:InputOutput"
+       style="fill:#00bc92;stroke:#000000;fill-opacity:1"
+       id="use1-54"
+       transform="matrix(0.26458333,0,0,0.26458333,646.42792,237.82959)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.265999"
+       x="665.73865"
+       y="254.97971"
+       id="text80"><tspan
+         sodipodi:role="line"
+         id="tspan80"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.266"
+         x="665.73865"
+         y="254.97971">El módulo</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.266"
+         x="665.73865"
+         y="258.94846"
+         id="tspan87">responde</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.266"
+         x="665.73865"
+         y="262.91721"
+         id="tspan88">correctamente</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:InputOutput"
+       style="fill:#00bc92;fill-opacity:1;stroke:#000000"
+       id="use1-54-3"
+       transform="matrix(0.26458333,0,0,0.26458333,703.18454,237.82959)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.265999"
+       x="722.95544"
+       y="256.96408"
+       id="text80-4"><tspan
+         sodipodi:role="line"
+         id="tspan80-1"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.266"
+         x="722.95544"
+         y="256.96408">El módulo</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.266"
+         x="722.95544"
+         y="260.93283"
+         id="tspan88-3">falla</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.263889px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 682.15054,223.15068 40.47676,0.0121"
+       id="path91"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.254706px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 630.7483,67.209582 h 17.79885"
+       id="path94"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.264834px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 681.82776,129.61888 h 42.48155 v 115.55454"
+       id="path4"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.88056px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="678.7182"
+       y="16.659607"
+       id="text24-0-7"><tspan
+         sodipodi:role="line"
+         style="font-weight:bold;font-size:3.88056px;stroke-width:0.254"
+         x="678.7182"
+         y="16.659607"
+         id="tspan30-1">Implementación y mediciones de prueba del circuito</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1;stroke-opacity:1"
+       x="666.42902"
+       y="144.78011"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1;stroke-opacity:1"
+         x="666.42902"
+         y="144.78011">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1;stroke-opacity:1"
+       x="666.63831"
+       y="176.81792"
+       id="text1-8"><tspan
+         sodipodi:role="line"
+         id="tspan1-2"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1;stroke-opacity:1"
+         x="666.63831"
+         y="176.81792">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1;stroke-opacity:1"
+       x="667.04193"
+       y="237.07077"
+       id="text1-8-7"><tspan
+         sodipodi:role="line"
+         id="tspan1-2-1"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1;stroke-opacity:1"
+         x="667.04193"
+         y="237.07077">Si</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.265;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 666.27165,233.81166 h 0.0283 v 11.45915"
+       id="path5"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
+       x="684.97437"
+       y="222.37572"
+       id="text44"><tspan
+         sodipodi:role="line"
+         id="tspan44"
+         style="stroke-width:0.265"
+         x="684.97437"
+         y="222.37572">No</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
+       x="644.65509"
+       y="159.81256"
+       id="text44-6"><tspan
+         sodipodi:role="line"
+         id="tspan44-1"
+         style="stroke-width:0.265"
+         x="644.65509"
+         y="159.81256">No</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
+       x="684.12036"
+       y="128.53561"
+       id="text44-2"><tspan
+         sodipodi:role="line"
+         id="tspan44-16"
+         style="stroke-width:0.265"
+         x="684.12036"
+         y="128.53561">No</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#dde3c2;fill-opacity:1;stroke:#000000"
+       id="use1-2-23"
+       transform="matrix(0.29084484,0,0,0.29273768,59.556882,519.5026)"
+       inkscape:export-filename="C:\Users\---\Downloads\Diagrama de flujos global - Metodología de trabajo.png"
+       inkscape:export-xdpi="1000"
+       inkscape:export-ydpi="1000" />
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#c1502e;fill-opacity:0.86387432;stroke:#000000"
+       id="use1-341"
+       transform="matrix(0.26458333,0,0,0.26458333,-101.11949,460.28223)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#dde3c2;fill-opacity:1;stroke:#000000"
+       id="use1-4-1"
+       transform="matrix(0.27167192,0,0,0.29637844,-20.426151,457.83658)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#c1502e;fill-opacity:0.86387432;stroke:#000000"
+       id="use1-5-3"
+       transform="matrix(0.26458333,0,0,0.26458333,-60.850675,460.28223)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.10444401px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;white-space:pre;inline-size:43.3098;display:inline;fill:#ffffff;stroke:#000000;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       x="126.6549"
+       y="27.618752"
+       id="text2-8"
+       transform="translate(-207.18733,449.72059)"><tspan
+         x="126.6549"
+         y="27.618752"
+         id="tspan84"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan83">Diseño del
+</tspan></tspan><tspan
+         x="126.6549"
+         y="31.499305"
+         id="tspan89"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan85">esquemático</tspan><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan86">
+</tspan></tspan><tspan
+         x="126.6549"
+         y="35.379859"
+         id="tspan91"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan90">del módulo</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.10444401px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#ffffff;stroke:#000000;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       x="-40.965843"
+       y="479.02832"
+       id="text10-3"><tspan
+         sodipodi:role="line"
+         id="tspan10-1"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="-40.965843"
+         y="479.02832">Simulaciones del</tspan><tspan
+         sodipodi:role="line"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="-40.965843"
+         y="482.99707"
+         id="tspan11-9">esquemático</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#c1502e;fill-opacity:0.86387432;stroke:#000000"
+       id="use1-3-8"
+       transform="matrix(0.26458333,0,0,0.26458333,21.163175,460.89254)" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="-0.13302384"
+       y="478.09338"
+       id="text13-6"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="-0.1330235"
+         y="478.09338"
+         id="tspan15-5">¿La simulación</tspan><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="-0.13302356"
+         y="481.97394"
+         id="tspan14-0">responde como</tspan><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="-0.13302352"
+         y="485.85449"
+         id="tspan16-2">se espera?</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="0.73535389"
+       y="494.33301"
+       id="text20-2"><tspan
+         sodipodi:role="line"
+         id="tspan20-4"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.254"
+         x="0.73535389"
+         y="494.33301">No</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.10444401px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       x="41.061958"
+       y="481.90356"
+       id="text22-5"><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="41.061958"
+         y="481.90356"
+         id="tspan8">Diseño del PCB</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="17.27644"
+       y="479.35178"
+       id="text23-0"><tspan
+         sodipodi:role="line"
+         id="tspan23-0"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.254"
+         x="17.27644"
+         y="479.35178">Si</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#c1502e;fill-opacity:0.86387432;stroke:#000000"
+       id="use1-7-6"
+       transform="matrix(0.26458333,0,0,0.26458333,61.696791,460.89254)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#c1502e;fill-opacity:0.86387432;stroke:#000000"
+       id="use1-9-1"
+       transform="matrix(0.26458333,0,0,0.26458333,102.72621,461.06744)" />
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#dde3c2;fill-opacity:1;stroke:#000000"
+       id="use1-34-3"
+       transform="matrix(0.2752612,0,0,0.29462155,60.753503,489.04234)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.10444401px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       x="81.70385"
+       y="480.02701"
+       id="text24-8"><tspan
+         sodipodi:role="line"
+         id="tspan24-9"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="81.70385"
+         y="480.02701">Implementación</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="81.70385"
+         y="483.99576"
+         id="tspan25-3">del circuito</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.10444401px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       x="122.49248"
+       y="480.10889"
+       id="text26-4"><tspan
+         sodipodi:role="line"
+         id="tspan26-4"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="122.49248"
+         y="480.10889">Mediciones sobre</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="122.49248"
+         y="484.07764"
+         id="tspan27-6">el circuito</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="81.315826"
+       y="507.34402"
+       id="text13-7-06"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="81.315826"
+         y="507.34402"
+         id="tspan15-4-6">¿El circuito</tspan><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="81.315826"
+         y="511.22458"
+         id="tspan14-2-1">responde como</tspan><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="81.315826"
+         y="515.1051"
+         id="tspan16-7-8">la simulación?</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Decision"
+       style="fill:#dde3c2;fill-opacity:1;stroke:#000000"
+       id="use1-34-8-4"
+       transform="matrix(0.28582396,0,0,0.29288012,19.363545,519.26049)" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="41.051052"
+       y="538.08917"
+       id="text13-7-2-9"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="41.051052"
+         y="538.08917"
+         id="tspan16-7-3-6">¿El problema</tspan><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="41.051052"
+         y="541.96973"
+         id="tspan40-3">se identifica</tspan><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="41.051052"
+         y="545.85028"
+         id="tspan41-7">y soluciona?</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+       x="81.499985"
+       y="538.21674"
+       id="text13-7-0-8"><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="81.499985"
+         y="538.21674"
+         id="tspan16-7-0-8">¿Es el último</tspan><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="81.499985"
+         y="542.09729"
+         id="tspan31-2">módulo a</tspan><tspan
+         sodipodi:role="line"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.10443997px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254"
+         x="81.499985"
+         y="545.97784"
+         id="tspan32-9">implementar?</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#c1502e;fill-opacity:0.86387432;stroke:#000000"
+       id="use1-6-1"
+       transform="matrix(0.26458333,0,0,0.26458333,102.84391,551.85794)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.10444401px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       x="122.59752"
+       y="570.90723"
+       id="text28-3"><tspan
+         sodipodi:role="line"
+         id="tspan28-5"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="122.59752"
+         y="570.90723">Mediciones finales</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="122.59752"
+         y="574.87598"
+         id="tspan29-9">del sistema</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#c1502e;fill-opacity:0.86387432;stroke:#000000"
+       id="use1-44-8"
+       transform="matrix(0.26458333,0,0,0.26458333,61.526478,551.85793)" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.10444401px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       x="81.40358"
+       y="568.9151"
+       id="text33-4"><tspan
+         sodipodi:role="line"
+         id="tspan33-0"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="81.40358"
+         y="568.9151">Se procede con</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="81.40358"
+         y="572.88385"
+         id="tspan34-7">el siguiente</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="81.40358"
+         y="576.8526"
+         id="tspan35-6">módulo</tspan></text>
+    <use
+       xlink:href="#FlowSymbols.svg:Process"
+       style="fill:#c1502e;fill-opacity:0.86387432;stroke:#000000"
+       id="use1-49-3"
+       transform="matrix(0.26458333,0,0,0.26458333,21.163175,491.27921)"
+       inkscape:connector-avoid="true" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.10444401px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       x="41.096893"
+       y="510.32065"
+       id="text36-6"><tspan
+         sodipodi:role="line"
+         id="tspan36-1"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Semi-Bold';stroke-width:0.254;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="41.096893"
+         y="510.32065">Troubleshooting</tspan><tspan
+         sodipodi:role="line"
+         style="stroke-width:0.254;-inkscape-font-specification:'Montserrat, Semi-Bold';font-family:Montserrat;font-weight:600;font-style:normal;font-stretch:normal;font-variant:normal;font-size:3.10444401px;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         x="41.096893"
+         y="514.28943"
+         id="tspan37-5">del circuito</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444123px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="81.843369"
+       y="525.13293"
+       id="text64-54"><tspan
+         sodipodi:role="line"
+         id="tspan64-1"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444123px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0"
+         x="81.843369"
+         y="525.13293">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="99.086823"
+       y="540.69733"
+       id="text65-20"><tspan
+         sodipodi:role="line"
+         id="tspan65-01"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0"
+         x="99.086823"
+         y="540.69733">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444123px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="81.731514"
+       y="555.65515"
+       id="text66-4"><tspan
+         sodipodi:role="line"
+         id="tspan66-6"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444123px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0"
+         x="81.731514"
+         y="555.65515">No</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="60.733192"
+       y="509.87436"
+       id="text67-0"><tspan
+         sodipodi:role="line"
+         id="tspan67-71"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0"
+         x="60.733192"
+         y="509.87436">No</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="57.94978"
+       y="540.16815"
+       id="text68-7"><tspan
+         sodipodi:role="line"
+         id="tspan68-7"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0"
+         x="57.94978"
+         y="540.16815">Si</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none"
+       x="17.575577"
+       y="540.0755"
+       id="text69-7"><tspan
+         sodipodi:role="line"
+         id="tspan69-7"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.10444px;font-family:Montserrat;-inkscape-font-specification:'Montserrat, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0"
+         x="17.575577"
+         y="540.0755">No</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.23976px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5)"
+       d="m -65.581622,480.12598 h 7.49974"
+       id="path44-1"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.230619px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5-6)"
+       d="m -25.250352,480.06496 h 6.93879"
+       id="path44-1-8"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.228658px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5-6-2)"
+       d="m 16.76027,480.06496 h 6.821284"
+       id="path44-1-8-4"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.23976px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5-6-2-3)"
+       d="m 56.708423,480.06496 h 7.49974"
+       id="path44-1-8-4-0"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.221078px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5-6-2-3-0-1)"
+       d="M 81.370256,522.82947 V 529.206"
+       id="path44-1-8-4-0-9-6"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.218839px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5-6-2-3-0-1-8)"
+       d="m 41.006925,521.65291 v 6.248"
+       id="path44-1-8-4-0-9-6-0"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.220153px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5-6-2-3-0-1-5)"
+       d="m 81.370245,553.16743 v 6.32326"
+       id="path44-1-8-4-0-9-6-7"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.222857px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5-6-2-3-41)"
+       d="M 64.528169,511.12293 H 58.048626"
+       id="path44-1-8-4-0-88"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.192284px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5-6-2-3-41-4)"
+       d="m 57.566521,541.35783 h 4.82368"
+       id="path44-1-8-4-0-88-9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.23976px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker45-5-6-2-3-4)"
+       d="m 97.550136,480.23986 h 7.499744"
+       id="path44-1-8-4-0-8"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.253796px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="m 122.5567,491.46958 v 19.67647 H 99.31174"
+       id="path9"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.247549px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="M 98.423042,541.35791 H 122.73177 V 559.4627"
+       id="path10"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.259637px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker59)"
+       d="M 25.142834,541.35203 V 492.58941 H -81.286497"
+       id="path11"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.250908px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m -0.050757,491.9201 v 49.09568"
+       id="path12"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+  </g>
+</svg>
