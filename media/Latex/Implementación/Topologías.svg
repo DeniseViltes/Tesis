@@ -9,7 +9,7 @@
    id="svg1"
    inkscape:version="1.4 (86a8ad7, 2024-10-11)"
    sodipodi:docname="Topologías.svg"
-   inkscape:export-filename="C:\Users\Sebas\Desktop\Celda torre.png"
+   inkscape:export-filename="..\..\presentación\Figuras\Ejemplo tres celdas torre.png"
    inkscape:export-xdpi="2000"
    inkscape:export-ydpi="2000"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -29,12 +29,12 @@
      inkscape:document-units="mm"
      showguides="true"
      inkscape:zoom="1.4142136"
-     inkscape:cx="303.3488"
+     inkscape:cx="295.21707"
      inkscape:cy="814.94054"
-     inkscape:window-width="1366"
-     inkscape:window-height="705"
-     inkscape:window-x="-32000"
-     inkscape:window-y="-32000"
+     inkscape:window-width="1350"
+     inkscape:window-height="755"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
      inkscape:window-maximized="0"
      inkscape:current-layer="layer1"
      showgrid="false" />
@@ -1368,45 +1368,45 @@
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
-       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke-width:0.265;stroke-dasharray:none;fill-opacity:1"
-       x="-259.34012"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Montserrat;-inkscape-font-specification:Montserrat;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
+       x="-260.92764"
        y="58.136372"
        id="text1-2-0-8"
        transform="rotate(-90)"><tspan
          sodipodi:role="line"
          id="tspan1-7-0-7"
-         style="fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
-         x="-259.34012"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Montserrat;-inkscape-font-specification:Montserrat;fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
+         x="-260.92764"
          y="58.136372">Señal<tspan
-   style="font-size:65%;baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none;fill:#000000;fill-opacity:1"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Montserrat;-inkscape-font-specification:Montserrat;baseline-shift:sub;fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
    id="tspan2-6-6-4">1</tspan></tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none"
-       x="-259.38293"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Montserrat;-inkscape-font-specification:Montserrat;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none"
+       x="-260.97046"
        y="62.800869"
        id="text1-0-1-13-2"
        transform="rotate(-90)"><tspan
          sodipodi:role="line"
          id="tspan1-2-4-8-7"
-         style="fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
-         x="-259.38293"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Montserrat;-inkscape-font-specification:Montserrat;fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
+         x="-260.97046"
          y="62.800869">Señal<tspan
-   style="font-size:65%;baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Montserrat;-inkscape-font-specification:Montserrat;baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none"
    id="tspan2-8-2-9-79">2</tspan></tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none"
-       x="-259.37234"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Montserrat;-inkscape-font-specification:Montserrat;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none"
+       x="-260.95987"
        y="67.465347"
        id="text1-8-3-3-3"
        transform="rotate(-90)"><tspan
          sodipodi:role="line"
          id="tspan1-6-2-44-1"
-         style="fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
-         x="-259.37234"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Montserrat;-inkscape-font-specification:Montserrat;fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
+         x="-260.95987"
          y="67.465347">Señal<tspan
-   style="font-size:65%;baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none"
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;font-family:Montserrat;-inkscape-font-specification:Montserrat;baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none"
    id="tspan2-5-2-6-9">3</tspan></tspan></text>
     <use
        xlink:href="#FlowSymbols.svg:Process"
@@ -1425,7 +1425,7 @@
          x="69.674149"
          y="231.29059">Circuito 1</tspan></text>
     <rect
-       style="fill:#c1502e;fill-opacity:1;stroke:#000000;stroke-width:0.665001;stroke-opacity:1"
+       style="fill:#c1502e;fill-opacity:0.56027162;stroke:#000000;stroke-width:0.665001;stroke-opacity:1"
        id="rect1-2-0"
        width="32.279167"
        height="6.3773007"
@@ -1505,7 +1505,7 @@
          x="69.608276"
          y="214.90176">Circuito 2</tspan></text>
     <rect
-       style="fill:#c1502e;fill-opacity:1;stroke:#000000;stroke-width:0.665001;stroke-opacity:1"
+       style="fill:#c1502e;fill-opacity:0.55517828;stroke:#000000;stroke-width:0.665001;stroke-opacity:1"
        id="rect1-7-0"
        width="32.279167"
        height="6.3773007"
@@ -1582,7 +1582,7 @@
          x="69.605942"
          y="198.38892">Circuito 3</tspan></text>
     <rect
-       style="fill:#c1502e;fill-opacity:1;stroke:#000000;stroke-width:0.665001;stroke-opacity:1"
+       style="fill:#c1502e;fill-opacity:0.56366724;stroke:#000000;stroke-width:0.665001;stroke-opacity:1"
        id="rect1-1-1"
        width="32.279167"
        height="6.3773007"
@@ -1671,45 +1671,45 @@
        y="219.64317" />
     <text
        xml:space="preserve"
-       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none"
+       style="font-size:3.52777778px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none;-inkscape-font-specification:Montserrat;font-family:Montserrat;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
        x="-189.54984"
        y="58.387096"
        id="text1-2-0-5-9"
        transform="rotate(-90)"><tspan
          sodipodi:role="line"
          id="tspan1-7-0-5-8"
-         style="fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none;font-size:3.52777778px;-inkscape-font-specification:Montserrat;font-family:Montserrat;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
          x="-189.54984"
          y="58.387096">Señal<tspan
-   style="font-size:65%;baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none"
+   style="baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none;font-size:3.52777778px;-inkscape-font-specification:Montserrat;font-family:Montserrat;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
    id="tspan2-6-6-3-4">1</tspan></tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none"
+       style="font-size:3.52777778px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none;-inkscape-font-specification:Montserrat;font-family:Montserrat;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
        x="-189.59265"
        y="63.051586"
        id="text1-0-1-13-3-0"
        transform="rotate(-90)"><tspan
          sodipodi:role="line"
          id="tspan1-2-4-8-3-7"
-         style="fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none;font-size:3.52777778px;-inkscape-font-specification:Montserrat;font-family:Montserrat;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
          x="-189.59265"
          y="63.051586">Señal<tspan
-   style="font-size:65%;baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none"
+   style="baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none;font-size:3.52777778px;-inkscape-font-specification:Montserrat;font-family:Montserrat;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
    id="tspan2-8-2-9-7-6">2</tspan></tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:3.175px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none"
+       style="font-size:3.52777778px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;stroke-width:0.265;stroke-dasharray:none;-inkscape-font-specification:Montserrat;font-family:Montserrat;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
        x="-189.58206"
        y="67.716064"
        id="text1-8-3-3-4-3"
        transform="rotate(-90)"><tspan
          sodipodi:role="line"
          id="tspan1-6-2-44-3-6"
-         style="fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.265;stroke-dasharray:none;font-size:3.52777778px;-inkscape-font-specification:Montserrat;font-family:Montserrat;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
          x="-189.58206"
          y="67.716064">Señal<tspan
-   style="font-size:65%;baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none"
+   style="baseline-shift:sub;stroke-width:0.265;stroke-dasharray:none;font-size:3.52777778px;-inkscape-font-specification:Montserrat;font-family:Montserrat;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
    id="tspan2-5-2-6-8-1">3</tspan></tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.665;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
