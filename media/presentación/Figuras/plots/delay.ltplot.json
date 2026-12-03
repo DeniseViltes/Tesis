@@ -1,0 +1,84 @@
+{
+  "format": "ltspice-plotter-project",
+  "version": 1,
+  "datasets": [
+    "..\\..\\..\\Latex\\Diseño del circuito\\delay\\corriente_en_celda.txt",
+    "..\\..\\..\\Latex\\Diseño del circuito\\delay\\corriente_en_celda_con_delay.txt"
+  ],
+  "controls": {
+    "theme": "olive_pacoty",
+    "mode": 1,
+    "subplot_layout": "1x1",
+    "subplot_titles": "",
+    "manual_panels": false,
+    "x_scale": "x1e3",
+    "x_signal": "time",
+    "y_scale_index": 1,
+    "use_y2": false,
+    "y2_signal": null,
+    "y2_scale_index": 0,
+    "y2_label": "Y2",
+    "legend": "Auto (best)",
+    "cursors_enabled": true,
+    "use_tex": false,
+    "title": "",
+    "x_label": "Tiempo [ms]",
+    "y_label": "Corriente [A]",
+    "single_curve_column": 0,
+    "single_curve_name": "$I_{Cij}$",
+    "operation": "Suma (+)",
+    "only_operation_result": false
+  },
+  "selected_signals": [
+    {
+      "dataset": 0,
+      "column": 1
+    }
+  ],
+  "panel_assignments": [],
+  "signal_names": [
+    {
+      "dataset": 0,
+      "column": 1,
+      "name": "-I(Vcell12)"
+    },
+    {
+      "dataset": 1,
+      "column": 1,
+      "name": "-I(Vcell15)"
+    }
+  ],
+  "curve_style": {
+    "color": null,
+    "linewidth": 2.5,
+    "linestyle": "-",
+    "marker": null,
+    "alpha": 1.0,
+    "visible": true
+  },
+  "curve_color_custom": false,
+  "style_cache": {
+    "('DSCOL', 0, 1)": {
+      "color": "#5A7411",
+      "linestyle": "-",
+      "linewidth": 2.5,
+      "marker": "None",
+      "markersize": 5.0,
+      "markerfacecolor": "#5A7411",
+      "markeredgecolor": "#5A7411",
+      "alpha": 1.0,
+      "visible": true
+    }
+  },
+  "line_names": [
+    {
+      "key": [
+        "DSCOL",
+        0,
+        1
+      ],
+      "name": "$I_{Cij}$"
+    }
+  ],
+  "line_transforms": []
+}

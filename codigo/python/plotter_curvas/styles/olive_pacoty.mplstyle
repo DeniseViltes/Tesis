@@ -1,0 +1,54 @@
+# Olive + Pacoty-inspired palette | Tesis
+# Curves: olive, rust, teal, purple, mustard, pink, cyan, dark olive
+axes.prop_cycle: cycler('color', ['5A7411', 'C1502E', '2F6F73', '5A5B9F', 'F0C05A', 'D94F70', '7BC4C4', '3C4D0B'])
+
+# Background and axes
+figure.facecolor: none
+axes.facecolor: F0EEDC
+axes.edgecolor: white
+axes.linewidth: 0
+axes.axisbelow: True
+axes.grid: True
+axes.spines.top: False
+axes.spines.right: False
+
+# Grid
+grid.color: white
+grid.linestyle: -
+grid.linewidth: 1
+# Typography
+font.family: sans-serif
+font.sans-serif: Montserrat, Arial, DejaVu Sans
+font.size: 16
+
+axes.titlesize: 20
+axes.labelsize: 18
+xtick.labelsize: 16
+ytick.labelsize: 16
+legend.fontsize: 16
+legend.title_fontsize: 18
+figure.titlesize: 22
+
+text.color: 262626
+axes.labelcolor: 262626
+axes.titlecolor: 262626
+xtick.color: 262626
+ytick.color: 262626
+
+# Lines and markers
+lines.linewidth: 2
+lines.solid_capstyle: round
+lines.markersize: 5
+patch.edgecolor: none
+
+# Ticks and legend
+xtick.major.size: 0
+ytick.major.size: 0
+xtick.minor.size: 0
+ytick.minor.size: 0
+legend.frameon: False
+legend.labelcolor: 262626
+
+# Export
+savefig.dpi: 300
+savefig.facecolor: none

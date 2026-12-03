@@ -15,6 +15,7 @@ THEMES = {
     "pacoty": Theme(str(_STYLE_DIR / "pacoty.mplstyle")),
     "pitayasmoothie-dark": Theme(str(_STYLE_DIR / "pitayasmoothie-dark.mplstyle")),
     "pitayasmoothie-light": Theme(str(_STYLE_DIR / "pitayasmoothie-light.mplstyle")),
+    "olive_pacoty": Theme(str(_STYLE_DIR / "olive_pacoty.mplstyle")),
 
     # estilos incluidos en matplotlib
 
