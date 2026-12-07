@@ -107,12 +107,11 @@ def _detect_skip_header_auto(path: str, max_lines: int = 200) -> int:
         parts = _split_fields(s, delim)
         if len(parts) < 2:
             return False
-        try:
-            _parse_num(parts[0], delim)
-            _parse_num(parts[1], delim)
-            return True
-        except Exception:
-            return False
+        # Metadata can contain numbers (timestamps, periods, channel names).
+        # Data fields start with a number, optionally followed by a unit.
+        if delim != ",":
+            parts = [part.replace(",", ".") for part in parts[:2]]
+        return all(NUM_RE.match(part) for part in parts[:2])
 
     with open(path, "r", encoding="utf-8", errors="replace") as f:
         for i, line in enumerate(f):
@@ -258,7 +257,7 @@ def read_ltspice_table(path: str, skip_header: int | str = 1):
     if data.ndim != 2 or data.shape[1] < 2:
         raise ValueError("No pude leer 2 o más columnas numéricas. Revisá separador y header.")
 
-    if colnames and len(colnames) != data.shape[1]:
+    if len(colnames) != data.shape[1]:
         colnames = tuple(f"col_{i}" for i in range(data.shape[1]))
 
     return data, header, colnames

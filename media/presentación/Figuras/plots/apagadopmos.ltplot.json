@@ -1,0 +1,498 @@
+{
+  "format": "ltspice-plotter-project",
+  "version": 1,
+  "datasets": [
+    "..\\..\\..\\..\\Mediciones\\Circuito final\\Mediciones finales\\11-11-2026\\BA.csv",
+    "..\\..\\..\\..\\Mediciones\\Circuito final\\Mediciones finales\\11-11-2026\\BE.csv",
+    "..\\..\\..\\..\\Mediciones\\Circuito final\\Mediciones finales\\11-11-2026\\CA.csv",
+    "..\\..\\..\\..\\Mediciones\\Circuito final\\Mediciones finales\\11-11-2026\\CE.csv",
+    "..\\..\\..\\..\\Mediciones\\Circuito final\\Mediciones finales\\11-11-2026\\NMOS-apagado.txt",
+    "..\\..\\..\\..\\Mediciones\\Circuito final\\Mediciones finales\\11-11-2026\\NMOS-encendido.txt",
+    "..\\..\\..\\..\\Mediciones\\Circuito final\\Mediciones finales\\11-11-2026\\PMOS-apagado.txt",
+    "..\\..\\..\\..\\Mediciones\\Circuito final\\Mediciones finales\\11-11-2026\\PMOS-encendido.txt"
+  ],
+  "controls": {
+    "theme": "olive_pacoty",
+    "mode": 1,
+    "subplot_layout": "2x1",
+    "subplot_titles": "",
+    "manual_panels": true,
+    "x_scale": "x1e3",
+    "x_signal": null,
+    "y_scale_index": 0,
+    "use_y2": false,
+    "y2_signal": null,
+    "y2_scale_index": 0,
+    "y2_label": "Y2",
+    "legend": "Auto (best)",
+    "cursors_enabled": true,
+    "use_tex": false,
+    "title": "",
+    "x_label": "Tiempo [ms]",
+    "y_label": "Tensión [V]",
+    "single_curve_column": 0,
+    "single_curve_name": "$V_{GS}$ P-MOSFET medido",
+    "operation": "Suma (+)",
+    "only_operation_result": false
+  },
+  "selected_signals": [
+    {
+      "dataset": 0,
+      "column": 1
+    }
+  ],
+  "panel_assignments": [
+    {
+      "panel": 0,
+      "signals": [
+        [
+          1,
+          3
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "panel": 1,
+      "signals": [
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    }
+  ],
+  "signal_names": [
+    {
+      "dataset": 0,
+      "column": 1,
+      "name": "col_1"
+    },
+    {
+      "dataset": 0,
+      "column": 2,
+      "name": "col_2"
+    },
+    {
+      "dataset": 0,
+      "column": 3,
+      "name": "col_3"
+    },
+    {
+      "dataset": 1,
+      "column": 1,
+      "name": "col_1"
+    },
+    {
+      "dataset": 1,
+      "column": 2,
+      "name": "col_2"
+    },
+    {
+      "dataset": 1,
+      "column": 3,
+      "name": "col_3"
+    },
+    {
+      "dataset": 2,
+      "column": 1,
+      "name": "col_1"
+    },
+    {
+      "dataset": 2,
+      "column": 2,
+      "name": "col_2"
+    },
+    {
+      "dataset": 2,
+      "column": 3,
+      "name": "col_3"
+    },
+    {
+      "dataset": 3,
+      "column": 1,
+      "name": "col_1"
+    },
+    {
+      "dataset": 3,
+      "column": 2,
+      "name": "col_2"
+    },
+    {
+      "dataset": 3,
+      "column": 3,
+      "name": "col_3"
+    },
+    {
+      "dataset": 4,
+      "column": 1,
+      "name": "V(n024)"
+    },
+    {
+      "dataset": 5,
+      "column": 1,
+      "name": "V(n024)"
+    },
+    {
+      "dataset": 6,
+      "column": 1,
+      "name": "V(N020,out_1)"
+    },
+    {
+      "dataset": 7,
+      "column": 1,
+      "name": "V(N035,out_1)"
+    }
+  ],
+  "curve_style": {
+    "color": "#f0c05a",
+    "linewidth": 2.5,
+    "linestyle": "-",
+    "marker": null,
+    "alpha": 1.0,
+    "visible": true
+  },
+  "curve_color_custom": true,
+  "style_cache": {
+    "('PANEL', 0, 'DSCOL', 1, 3)": {
+      "color": "#5A7411",
+      "linestyle": "-",
+      "linewidth": 2.5,
+      "marker": "None",
+      "markersize": 5.0,
+      "markerfacecolor": "#5A7411",
+      "markeredgecolor": "#5A7411",
+      "alpha": 1.0,
+      "visible": true
+    },
+    "('PANEL', 0, 'DSCOL', 6, 1)": {
+      "color": "#C1502E",
+      "linestyle": "-",
+      "linewidth": 2.5,
+      "marker": "None",
+      "markersize": 5.0,
+      "markerfacecolor": "#C1502E",
+      "markeredgecolor": "#C1502E",
+      "alpha": 1.0,
+      "visible": true
+    },
+    "('PANEL', 1, 'DSCOL', 3, 3)": {
+      "color": [
+        0.1843137254901961,
+        0.43529411764705883,
+        0.45098039215686275,
+        1.0
+      ],
+      "linestyle": "-",
+      "linewidth": 2.5,
+      "marker": "None",
+      "markersize": 5.0,
+      "markerfacecolor": "#2f6f73ff",
+      "markeredgecolor": "#2f6f73ff",
+      "alpha": 1.0,
+      "visible": true
+    },
+    "('PANEL', 1, 'DSCOL', 5, 1)": {
+      "color": [
+        0.9411764705882353,
+        0.7529411764705882,
+        0.35294117647058826,
+        1.0
+      ],
+      "linestyle": "-",
+      "linewidth": 2.5,
+      "marker": "None",
+      "markersize": 5.0,
+      "markerfacecolor": "#f0c05aff",
+      "markeredgecolor": "#f0c05aff",
+      "alpha": 1.0,
+      "visible": true
+    }
+  },
+  "line_names": [
+    {
+      "key": [
+        "DSCOL",
+        0,
+        1
+      ],
+      "name": "[BA.csv] col_1"
+    },
+    {
+      "key": [
+        "DSCOL",
+        0,
+        3
+      ],
+      "name": "[BA.csv] col_3"
+    },
+    {
+      "key": [
+        "PANEL",
+        0,
+        "DSCOL",
+        0,
+        3
+      ],
+      "name": "$V_{GS}$ N-MOSFET medido"
+    },
+    {
+      "key": [
+        "PANEL",
+        0,
+        "DSCOL",
+        7,
+        1
+      ],
+      "name": "$V_{GS}$ P-MOSFET simulado"
+    },
+    {
+      "key": [
+        "PANEL",
+        1,
+        "DSCOL",
+        2,
+        2
+      ],
+      "name": "[CA.csv] col_2"
+    },
+    {
+      "key": [
+        "PANEL",
+        1,
+        "DSCOL",
+        4,
+        1
+      ],
+      "name": "$V_{GS}$ N-MOSFET simulado"
+    },
+    {
+      "key": [
+        "PANEL",
+        1,
+        "DSCOL",
+        2,
+        3
+      ],
+      "name": "$V_{GS}$ N-MOSFET medido"
+    },
+    {
+      "key": [
+        "OP",
+        0,
+        "+",
+        1,
+        4
+      ],
+      "name": "($V_{GS}$ P-MOSFET medido) + ($V_{GS}$ P-MOSFET simulado)"
+    },
+    {
+      "key": [
+        "PANEL",
+        0,
+        "DSCOL",
+        4,
+        1
+      ],
+      "name": "[NMOS-apagado.txt] V(n024)"
+    },
+    {
+      "key": [
+        "PANEL",
+        0,
+        "DSCOL",
+        1,
+        3
+      ],
+      "name": "$V_{GS}$ P-MOSFET medido"
+    },
+    {
+      "key": [
+        "PANEL",
+        0,
+        "DSCOL",
+        6,
+        1
+      ],
+      "name": "$V_{GS}$ P-MOSFET simulado"
+    },
+    {
+      "key": [
+        "PANEL",
+        1,
+        "DSCOL",
+        3,
+        3
+      ],
+      "name": "$V_{GS}$ N-MOSFET medido"
+    },
+    {
+      "key": [
+        "PANEL",
+        1,
+        "DSCOL",
+        5,
+        1
+      ],
+      "name": "$V_{GS}$ N-MOSFET simulado"
+    },
+    {
+      "key": [
+        "OP",
+        0,
+        "+",
+        1,
+        5
+      ],
+      "name": "([BE.csv] col_3) + ([PMOS-apagado.txt] V(N020,out_1))"
+    },
+    {
+      "key": [
+        "OP",
+        0,
+        "+",
+        1,
+        6
+      ],
+      "name": "([BE.csv] col_3) + ([PMOS-apagado.txt] V(N020,out_1))"
+    },
+    {
+      "key": [
+        "OP",
+        0,
+        "+",
+        1,
+        7
+      ],
+      "name": "([BE.csv] col_3) + ([PMOS-apagado.txt] V(N020,out_1))"
+    }
+  ],
+  "line_transforms": [
+    {
+      "key": [
+        "PANEL",
+        0,
+        "DSCOL",
+        7,
+        1
+      ],
+      "transform": {
+        "dx": -7.35,
+        "shift_points": 0,
+        "dy": 0.0,
+        "y_expression": "curva",
+        "trim_start": 292,
+        "trim_end": 5
+      }
+    },
+    {
+      "key": [
+        "PANEL",
+        0,
+        "DSCOL",
+        0,
+        3
+      ],
+      "transform": {
+        "dx": 0.0,
+        "shift_points": 0,
+        "dy": 0.0,
+        "y_expression": "curva",
+        "trim_start": 0,
+        "trim_end": 0
+      }
+    },
+    {
+      "key": [
+        "PANEL",
+        1,
+        "DSCOL",
+        4,
+        1
+      ],
+      "transform": {
+        "dx": 0.05,
+        "shift_points": 0,
+        "dy": 0.0,
+        "y_expression": "curva",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    },
+    {
+      "key": [
+        "PANEL",
+        1,
+        "DSCOL",
+        2,
+        3
+      ],
+      "transform": {
+        "dx": 0.0,
+        "shift_points": 0,
+        "dy": 0.0,
+        "y_expression": "curva",
+        "trim_start": 2,
+        "trim_end": 2
+      }
+    },
+    {
+      "key": [
+        "PANEL",
+        0,
+        "DSCOL",
+        6,
+        1
+      ],
+      "transform": {
+        "dx": -9.08,
+        "shift_points": 0,
+        "dy": 0.0,
+        "y_expression": "curva",
+        "trim_start": 154,
+        "trim_end": 1
+      }
+    },
+    {
+      "key": [
+        "PANEL",
+        1,
+        "DSCOL",
+        5,
+        1
+      ],
+      "transform": {
+        "dx": -7.22,
+        "shift_points": 0,
+        "dy": 0.0,
+        "y_expression": "curva",
+        "trim_start": 154,
+        "trim_end": 0
+      }
+    },
+    {
+      "key": [
+        "PANEL",
+        0,
+        "DSCOL",
+        1,
+        3
+      ],
+      "transform": {
+        "dx": 0.0,
+        "shift_points": 0,
+        "dy": 0.0,
+        "y_expression": "curva",
+        "trim_start": 0,
+        "trim_end": 0
+      }
+    }
+  ]
+}

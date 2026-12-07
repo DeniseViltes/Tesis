@@ -3,9 +3,9 @@ A sin zoom) swuitiching a 3,3V
 
 
 BE)Vgs Pmosfet encendido celda
-BA)Vgs Pmosfet encendido celda
+BA)Vgs Pmosfet apagado celda
 
-CA) Vgs nmosfet encendido celda
+CA) Vgs nmosfet apagado celda
 Ce)Vgs Nmosfet encendido celda
 
 Cap) salida sw con capacitor de 100u

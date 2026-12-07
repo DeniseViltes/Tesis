@@ -2121,6 +2121,16 @@ class MainWindow(QMainWindow):
     # -------------------------
     # Export
     # -------------------------
+    def _save_plot(self, path, **save_options):
+        fig = self.canvas.fig
+        width, height = fig.get_size_inches()
+        try:
+            fig.set_size_inches(width * 1.5, height, forward=False)
+            fig.savefig(path, bbox_inches="tight", **save_options)
+        finally:
+            fig.set_size_inches(width, height, forward=False)
+            self.canvas.draw_idle()
+
     def save_png(self):
         path = self.datasets[0]["name"]
         archivo =  Path(path)
@@ -2130,7 +2140,7 @@ class MainWindow(QMainWindow):
             return
         if not p.lower().endswith(".png"):
             p += ".png"
-        self.canvas.fig.savefig(p, dpi=200, bbox_inches="tight")
+        self._save_plot(p, dpi=200)
 
     def save_editable(self):
         if not self.canvas.fig.axes:
@@ -2170,7 +2180,7 @@ class MainWindow(QMainWindow):
             return
         if not p.lower().endswith(".svg"):
             p += ".svg"
-        self.canvas.fig.savefig(p, bbox_inches="tight")
+        self._save_plot(p)
 
     def save_pdf(self):
         p, _ = QFileDialog.getSaveFileName(self, "Guardar", "ltspice_plot.pdf", "PDF (*.pdf)")
@@ -2178,7 +2188,7 @@ class MainWindow(QMainWindow):
             return
         if not p.lower().endswith(".pdf"):
             p += ".pdf"
-        self.canvas.fig.savefig(p, bbox_inches="tight")
+        self._save_plot(p)
 
     #-------------------------
     # Logica del editor de curvas
