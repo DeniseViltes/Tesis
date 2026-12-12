@@ -132,7 +132,7 @@ int Controlador_init(uint8_t bancos, uint8_t celdas){
 	}
 
     ctrl.estado = REPOSO;
-    ctrl.rl = 0;
+    ctrl.rl_mohm = 0;
     ctrl.modo = MODO_SIN_ASIGNAR;
     ctrl.control = CONTROL_MANUAL;
     ctrl.tension_objetivo = 0;
@@ -149,7 +149,7 @@ int Controlador_ActivarCircuito(controlador_modo_t modo){
     if (modo != MODO_CARGA && modo != MODO_DESCARGA) {
         return 1;
     }
-    if (modo == MODO_DESCARGA && ctrl.rl == 0) {
+    if (modo == MODO_DESCARGA && ctrl.rl_mohm == 0) {
         return 1;
     }
     ctrl.estado = ACTIVO;
@@ -244,7 +244,7 @@ int Controlador_Reiniciar(void){
 	}
 	Controlador_EnviarCeros();
 	ctrl.estado = REPOSO;
-	ctrl.rl = 0;
+	ctrl.rl_mohm = 0;
 	ctrl.modo = MODO_SIN_ASIGNAR;
 	BarridoCellNeg_Init(ctrl.bancos, ctrl.cant_bancos);
 	ctrl.control = CONTROL_MANUAL;
@@ -340,18 +340,18 @@ uint8_t Controlador_GetCantCeldas(void){
     return ctrl.cant_bancos ? ctrl.bancos[0].cant_celdas : 0;
 }
 
-int Controlador_SetResistenciaRL(uint16_t resistencia){
+int Controlador_SetResistenciaRL(uint32_t resistencia_mohm){
 	if (ctrl.estado != REPOSO) return 1;
 	if (ctrl.cant_bancos == 0) return 1;
-	if (resistencia == 0 || resistencia > 1000) return 1;
+	if (resistencia_mohm < RL_MIN_MOHM || resistencia_mohm > RL_MAX_MOHM) return 1;
 
-	ctrl.rl = resistencia;
+	ctrl.rl_mohm = resistencia_mohm;
 	return 0;
 }
 
 
-uint16_t Controlador_GetResistenciaRL(void){
-    return ctrl.rl;
+uint32_t Controlador_GetResistenciaRL(void){
+    return ctrl.rl_mohm;
 }
 
 static void Controlador_ClockPulse(void){
@@ -974,10 +974,10 @@ uint16_t Controlador_GetTensionSalidaOpamp(void){
 }
 
 
-uint16_t Controlador_GetTensionSalida(void){
-	if(ctrl.rl == 0) return 0u;
-	uint16_t corriente = Controlador_GetCorrienteDescarga();
-	return ctrl.rl*corriente;
+uint32_t Controlador_GetTensionSalida(void){
+	if (ctrl.rl_mohm == 0u) return 0u;
+	uint16_t corriente_mA = Controlador_GetCorrienteDescarga();
+	return (uint32_t)((uint64_t)ctrl.rl_mohm * corriente_mA / 1000u);
 }
 
 uint16_t Controlador_GetTensionBanco(uint8_t banco)

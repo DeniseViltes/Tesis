@@ -24,6 +24,8 @@
 #define UMBRAL_BALANCEO 0u
 #define INTERVALO_CAMBIO_AUTOMATICO_MS 1000u
 #define TENSION_NOMINAL_CELDA    3200u
+#define RL_MIN_MOHM 1000u
+#define RL_MAX_MOHM 1000000u
 
 
 typedef enum {
@@ -49,7 +51,7 @@ typedef enum {
 typedef struct {
 	banco_t bancos[CANT_BANCOS];
 	uint8_t cant_bancos;
-	uint16_t rl;
+	uint32_t rl_mohm;
 	uint16_t mediciones[ADC_NODE_COUNT];
 	uint16_t mediciones_anteriores[ADC_NODE_COUNT];
 	controlador_status_t estado;
@@ -72,8 +74,8 @@ void Controlador_AplicarEstados(void);
 controlador_status_t Controlador_GetEstado(void);
 uint8_t Controlador_GetCantBancos(void);
 uint8_t Controlador_GetCantCeldas(void);
-int Controlador_SetResistenciaRL(uint16_t resistencia);
-uint16_t Controlador_GetResistenciaRL(void);
+int Controlador_SetResistenciaRL(uint32_t resistencia_mohm);
+uint32_t Controlador_GetResistenciaRL(void);
 
 /* Comandos: 0 = aceptado, 1 = error; no confirma el estado fisico. */
 int Controlador_BypassBanco(uint8_t banco);
@@ -131,7 +133,7 @@ uint16_t Controlador_GetTensionSalidaOpamp(void);
  * Salida calculada mendiante la ley de ohm
  * Apartir del input de resistencia y la corriente medida
  */
-uint16_t Controlador_GetTensionSalida(void);
+uint32_t Controlador_GetTensionSalida(void);
 uint16_t Controlador_GetTensionBanco(uint8_t banco);
 uint16_t Controlador_GetCellNeg(uint8_t banco);
 /* Ultimo barrido completo. Indices desde cero; 1 = dato disponible.

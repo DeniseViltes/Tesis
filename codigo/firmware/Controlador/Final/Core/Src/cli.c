@@ -103,8 +103,8 @@ void cli_print_mediciones(void)
                  (unsigned)Controlador_GetTensionSalidaOpamp());
     cli_print(mensaje);
 
-    snprintf(mensaje, sizeof(mensaje), "Tensión en la salida por ley de ohm: %u mV\r\n",
-                     (unsigned)Controlador_GetTensionSalida());
+    snprintf(mensaje, sizeof(mensaje), "Tensión en la salida por ley de ohm: %lu mV\r\n",
+                     (unsigned long)Controlador_GetTensionSalida());
         cli_print(mensaje);
 
     for (uint8_t b = 0; b < Controlador_GetCantBancos(); b++) {
@@ -118,9 +118,9 @@ void cli_print_mediciones(void)
     snprintf(mensaje, sizeof(mensaje), "Corriente de descarga: %u mA\r\n",
              (unsigned)Controlador_GetCorrienteDescarga());
     cli_print(mensaje);
-    snprintf(mensaje, sizeof(mensaje), "Corriente de carga: %u mA\r\n",
+    /*snprintf(mensaje, sizeof(mensaje), "Corriente de carga: %u mA\r\n",
              (unsigned)Controlador_GetCorrienteCarga());
-    cli_print(mensaje);
+    cli_print(mensaje);*/
 
     if (Controlador_GetControl() == CONTROL_AUTOMATICO) {
         for (uint8_t b = 0; b < Controlador_GetCantBancos(); b++) {
@@ -171,8 +171,8 @@ static void cli_print_help(void)
         "      Vuelve a REPOSO y borra RL y el modo asignado.\r\n"
 		"  activar carga\r\n"
 		"      Habilita el circuito para cargar la bateria.\r\n"
-		"  activar descarga <RL_ohm>\r\n"
-		"      RL obligatoria: 1..1000 ohm enteros. Ejemplo: activar descarga 10\r\n"
+		"  activar descarga <RL_mohm>\r\n"
+		"      RL obligatoria: 1000..1000000 mOhm enteros. Ejemplo: activar descarga 10250\r\n"
 		"  prueba\r\n"
 		"      Habilita switches sin chequeos electricos.\r\n"
 		"  Para cambiar de modo, ejecutar init nuevamente.\r\n"
@@ -438,18 +438,19 @@ static void cli_handle_line(const char *line_in){
     if (strncmp(line_copy, "activar", 7) == 0) {
         char modo[16];
         char extra;
-        unsigned int rl;
+        char rl_texto[CLI_BUF_LEN];
 
-        if (sscanf(line_copy, "activar %15s %u %c",
-                   modo, &rl, &extra) == 2 &&
+        if (sscanf(line_copy, "activar %15s %63[0-9] %c",
+                   modo, rl_texto, &extra) == 2 &&
             (strcmp(modo, "descarga") == 0 || strcmp(modo, "d") == 0)) {
 
-            if (rl == 0 || rl > 1000u) {
-                cli_print("ERR: RL debe ser 1..1000 ohm\r\n");
+            unsigned long rl_mohm = strtoul(rl_texto, NULL, 10);
+            if (rl_mohm < RL_MIN_MOHM || rl_mohm > RL_MAX_MOHM) {
+                cli_print("ERR: RL debe ser 1000..1000000 mOhm\r\n");
                 return;
             }
 
-            if (Controlador_SetResistenciaRL((uint16_t)rl) != 0 ||
+            if (Controlador_SetResistenciaRL((uint32_t)rl_mohm) != 0 ||
                 Controlador_ActivarCircuito(MODO_DESCARGA) != 0) {
                 cli_print("ERR: no se pudo activar descarga\r\n");
                 return;
@@ -471,7 +472,7 @@ static void cli_handle_line(const char *line_in){
             return;
         }
 
-        cli_print("ERR: activar carga | activar descarga <RL_ohm>\r\n");
+        cli_print("ERR: activar carga | activar descarga <RL_mohm>\r\n");
         return;
     }
 
@@ -965,9 +966,9 @@ void CLI_ImprimirFalla(falla_t falla)
     case FALLA_SOBRECORRIENTE_DESCARGA:
         cli_print("FALLA: sobrecorriente de descarga\r\n");
         break;
-    case FALLA_SOBRECORRIENTE_CARGA:
+    /*case FALLA_SOBRECORRIENTE_CARGA:
         cli_print("FALLA: sobrecorriente de carga\r\n");
-        break;
+        break;*/
     case FALLA_SUBTENSION_CELDA:
         cli_print("FALLA: subtension de celda\r\n");
         break;

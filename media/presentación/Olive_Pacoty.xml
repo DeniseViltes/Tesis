@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:clrScheme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="Olive + Pacoty">
+  <a:dk1><a:srgbClr val="262626"/></a:dk1>
+  <a:lt1><a:srgbClr val="F0EEDC"/></a:lt1>
+  <a:dk2><a:srgbClr val="3C4D0B"/></a:dk2>
+  <a:lt2><a:srgbClr val="DDE3C2"/></a:lt2>
+  <a:accent1><a:srgbClr val="5A7411"/></a:accent1>
+  <a:accent2><a:srgbClr val="C1502E"/></a:accent2>
+  <a:accent3><a:srgbClr val="2F6F73"/></a:accent3>
+  <a:accent4><a:srgbClr val="5A5B9F"/></a:accent4>
+  <a:accent5><a:srgbClr val="F0C05A"/></a:accent5>
+  <a:accent6><a:srgbClr val="D94F70"/></a:accent6>
+  <a:hlink><a:srgbClr val="7BC4C4"/></a:hlink>
+  <a:folHlink><a:srgbClr val="B7B7B7"/></a:folHlink>
+</a:clrScheme>

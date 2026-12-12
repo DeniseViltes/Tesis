@@ -36,9 +36,9 @@ falla_t Fallas_EvaluarCorrientes(uint16_t corrienteDescarga_mA,
     if (corrienteDescarga_mA >= LIMITE_DESCARGA_MA) {
         return FALLA_SOBRECORRIENTE_DESCARGA;
     }
-    if (corrienteCarga_mA >= LIMITE_CARGA_MA) {
+    /*if (corrienteCarga_mA >= LIMITE_CARGA_MA) {
         return FALLA_SOBRECORRIENTE_CARGA;
-    }
+    }*/
     return FALLA_NINGUNA;
 }
 

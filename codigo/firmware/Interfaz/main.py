@@ -20,10 +20,102 @@ def normalized(text):
                    if unicodedata.category(c) != 'Mn')
 
 
+DARK_COLORS = {
+    '#F0EEDC': '#101923', '#262626': '#DCE7EF', '#3C4D0B': '#DDE3C2',
+    '#B7B7B7': '#526476', '#2F6F73': '#7BC4C4', '#FBF0D7': '#343024',
+    '#DDE3C2': '#263B31', '#5A7411': '#68862A', '#FFFFFF': '#182632',
+    '#C1502E': '#F0A083', '#F8ECE4': '#3D2628', '#E7F0F0': '#294954',
+    '#5A5B9F': '#B7B8F0',
+}
+
+
+def theme_color(color, dark):
+    return DARK_COLORS.get(color, color) if dark else color
+
+
+class OutputPlot(W.QWidget):
+    quantities = [('Tensión', 'V'), ('Corriente', 'A'), ('Potencia', 'W')]
+
+    def __init__(self):
+        super().__init__()
+        self.samples = deque(maxlen=1200)
+        self.started = None
+        self.quantity = 0
+        self.dark = False
+        self.setMinimumHeight(230)
+
+    def clear(self):
+        self.samples.clear()
+        self.started = None
+        self.update()
+
+    def add_sample(self, voltage, current):
+        now = time.monotonic()
+        if self.started is None:
+            self.started = now
+        self.samples.append((now, voltage, current, voltage * current))
+        self.update()
+
+    def set_quantity(self, index):
+        self.quantity = index
+        self.update()
+
+    def paintEvent(self, event):
+        painter = QtGui.QPainter(self)
+        painter.setRenderHint(QtGui.QPainter.RenderHint.Antialiasing)
+        painter.fillRect(self.rect(), QtGui.QColor(theme_color('#FFFFFF', self.dark)))
+        chart = QtCore.QRectF(85, 35, max(1, self.width() - 110), max(1, self.height() - 80))
+        name, unit = self.quantities[self.quantity]
+        painter.setPen(QtGui.QColor(theme_color('#262626', self.dark)))
+        painter.drawText(12, 22, f'{name} de salida ({unit})')
+        painter.drawText(QtCore.QRectF(chart.left(), chart.bottom() + 24, chart.width(), 20),
+                         QtCore.Qt.AlignmentFlag.AlignCenter, 'Tiempo desde el inicio del registro (s)')
+        if not self.samples:
+            painter.drawText(chart, QtCore.Qt.AlignmentFlag.AlignCenter, 'Esperando mediciones de salida…')
+            return
+        origin = self.started
+        end = max(10.0, self.samples[-1][0] - origin)
+        start = max(0.0, end - 600.0)
+        visible = [sample for sample in self.samples if sample[0] - origin >= start]
+        maximum = max(0.001, max(sample[self.quantity + 1] for sample in visible) * 1.1)
+        for step in range(5):
+            fraction = step / 4
+            y = chart.bottom() - fraction * chart.height()
+            x = chart.left() + fraction * chart.width()
+            painter.setPen(QtGui.QColor(theme_color('#DDE3C2', self.dark)))
+            painter.drawLine(QtCore.QPointF(chart.left(), y), QtCore.QPointF(chart.right(), y))
+            painter.drawLine(QtCore.QPointF(x, chart.top()), QtCore.QPointF(x, chart.bottom()))
+            painter.setPen(QtGui.QColor(theme_color('#262626', self.dark)))
+            painter.drawText(QtCore.QRectF(0, y - 9, 77, 18),
+                             QtCore.Qt.AlignmentFlag.AlignRight, f'{fraction * maximum:.3g}')
+            painter.drawText(QtCore.QRectF(x - 30, chart.bottom() + 4, 60, 18),
+                             QtCore.Qt.AlignmentFlag.AlignCenter, f'{start + fraction * (end - start):.0f}')
+        path = QtGui.QPainterPath()
+        previous = None
+        last_point = None
+        for sample in visible:
+            point = QtCore.QPointF(chart.left() + (sample[0] - origin - start) / (end - start) * chart.width(),
+                                  chart.bottom() - sample[self.quantity + 1] / maximum * chart.height())
+            if previous is None or sample[0] - previous > 2:
+                path.moveTo(point)
+            else:
+                path.lineTo(point)
+            previous = sample[0]
+            last_point = point
+        painter.setPen(QtGui.QPen(QtGui.QColor(('#7BC4C4', '#F0C05A', '#B7B8F0')[self.quantity] if self.dark else ('#5A7411', '#2F6F73', '#5A5B9F')[self.quantity]), 2))
+        painter.drawPath(path)
+        painter.setBrush(QtGui.QColor(('#7BC4C4', '#F0C05A', '#B7B8F0')[self.quantity] if self.dark else ('#5A7411', '#2F6F73', '#5A5B9F')[self.quantity]))
+        painter.drawEllipse(last_point, 3, 3)
+        painter.drawText(QtCore.QRectF(chart.left(), 4, chart.width(), 24),
+                         QtCore.Qt.AlignmentFlag.AlignRight,
+                         f'Último valor: {visible[-1][self.quantity + 1]:.3f} {unit}')
+
+
 class Panel(W.QMainWindow):
     def __init__(self, demo=False):
         super().__init__()
         self.demo = demo
+        self.dark = False
         self.port = None
         self.pending = None
         self.queue = deque()
@@ -33,6 +125,7 @@ class Panel(W.QMainWindow):
         self.last_measurement = 0
         self.last_poll = 0
         self.initialized = False
+        self.output_voltage = None
         self.confirmed_mode = 'Desconocido'
         self.setWindowTitle('Controlador  de celdas de Litio')
         self.resize(1240, 880)
@@ -40,7 +133,18 @@ class Panel(W.QMainWindow):
         scroll = W.QScrollArea()
         scroll.setWidgetResizable(True)
         scroll.setWidget(root)
-        self.setCentralWidget(scroll)
+        shell = W.QWidget()
+        shell_layout = W.QHBoxLayout(shell)
+        shell_layout.setContentsMargins(0, 0, 0, 0)
+        shell_layout.addWidget(scroll, 1)
+        self.theme_tabs = W.QTabBar()
+        self.theme_tabs.setShape(W.QTabBar.Shape.RoundedEast)
+        self.theme_tabs.addTab('Olive + Pacoty')
+        self.theme_tabs.addTab('Modo oscuro')
+        self.theme_tabs.setExpanding(False)
+        self.theme_tabs.setToolTip('Cambiar la paleta de la interfaz')
+        shell_layout.addWidget(self.theme_tabs, 0, QtCore.Qt.AlignmentFlag.AlignTop)
+        self.setCentralWidget(shell)
         layout = W.QVBoxLayout(root)
         layout.setContentsMargins(24, 20, 24, 20)
         title = W.QLabel('CONTROLADOR  DE CELDAS')
@@ -67,7 +171,7 @@ class Panel(W.QMainWindow):
         cards = W.QHBoxLayout()
         self.values = {}
         for key, title, unit in [('sum', 'SUMA DE BANCOS', 'V'), ('out', 'SALIDA · LEY DE OHM', 'V'),
-                                 ('charge', 'CORRIENTE DE CARGA', 'A'), ('discharge', 'CORRIENTE DE DESCARGA', 'A')]:
+                                 ('discharge', 'CORRIENTE DE DESCARGA', 'A')]:
             group = W.QGroupBox(title)
             col = W.QVBoxLayout(group)
             value = W.QLabel('— ' + unit)
@@ -88,9 +192,8 @@ class Panel(W.QMainWindow):
         self.button(r, 'Inicializar', lambda: self.send(f'init{self.banks.value()}{self.cells.value()}'))
         config.addLayout(r)
         r = W.QHBoxLayout()
-        self.resistance = self.spin(r, 'RL (Ω)', 1, 1000, 47)
+        self.resistance = self.spin(r, 'RL (mΩ)', 1000, 1000000, 47000)
         self.button(r, 'Activar descarga', lambda: self.send(f'activar descarga {self.resistance.value()}'))
-        self.button(r, 'Activar carga', lambda: self.send('activar carga'))
         self.button(r, 'PRUEBA (sin chequeos eléctricos)', lambda: self.send('prueba'))
         config.addLayout(r)
         r = W.QHBoxLayout()
@@ -107,7 +210,7 @@ class Panel(W.QMainWindow):
         self.button(r, 'Reiniciar / reposo', lambda: self.send('reiniciar'))
         self.button(r, 'Solicitar bypass', self.bypass, 'danger')
         config.addLayout(r)
-        note = W.QLabel('Inicializar deja el equipo en reposo. Activar carga, descarga o PRUEBA antes de controlar.\nEl bypass es una solicitud por serie; el corte de protección depende del STM32.')
+        note = W.QLabel('Init para inicializar la plataforma. Activar descarga o PRUEBA antes de controlar.')
         note.setWordWrap(True)
         config.addWidget(note)
         middle.addWidget(setup, 3)
@@ -122,7 +225,7 @@ class Panel(W.QMainWindow):
         self.table.setMinimumHeight(165)
         self.table.setMaximumHeight(190)
         grid.addWidget(self.table)
-        self.scan = W.QLabel('Barrido: sin datos · CELL_NEG no equivale necesariamente a tensión individual de celda.')
+        self.scan = W.QLabel('Barrido: sin datos.')
         self.scan.setWordWrap(True)
         grid.addWidget(self.scan)
         middle.addWidget(group, 4)
@@ -155,6 +258,22 @@ class Panel(W.QMainWindow):
         matrix_layout.addWidget(self.matrix_hint)
         layout.addWidget(matrix)
 
+        plot_group = W.QGroupBox('Salida · evolución temporal')
+        plot_layout = W.QVBoxLayout(plot_group)
+        plot_controls = W.QHBoxLayout()
+        plot_controls.addWidget(W.QLabel('Mostrar'))
+        self.plot_quantity = W.QComboBox()
+        self.plot_quantity.addItems(['Tensión (V)', 'Corriente (A)', 'Potencia (W)'])
+        plot_controls.addWidget(self.plot_quantity)
+        plot_controls.addStretch()
+        plot_controls.addWidget(W.QLabel('Últimos 10 minutos'))
+        self.output_plot = OutputPlot()
+        self.plot_quantity.currentIndexChanged.connect(self.output_plot.set_quantity)
+        self.button(plot_controls, 'Limpiar gráfico', self.output_plot.clear)
+        plot_layout.addLayout(plot_controls)
+        plot_layout.addWidget(self.output_plot)
+        layout.addWidget(plot_group)
+
         console_group = W.QGroupBox('Consola serie')
         console_layout = W.QVBoxLayout(console_group)
         self.console = W.QPlainTextEdit()
@@ -182,20 +301,31 @@ class Panel(W.QMainWindow):
         r.addStretch()
         r.addWidget(W.QLabel('DEMO · datos ficticios' if demo else 'Los estados se actualizan con las respuestas de la placa'))
         layout.addLayout(r)
-        self.setStyleSheet('''
-            QMainWindow, QWidget { background: #101923; color: #dce7ef; font: 10pt "Segoe UI"; }
-            QLabel#title { font-size: 18pt; font-weight: 700; color: #f0f7ff; }
-            QGroupBox { border: 1px solid #304253; border-radius: 9px; margin-top: 14px; padding: 12px 8px 8px; }
-            QGroupBox::title { subcontrol-origin: margin; left: 12px; color: #90a9bc; }
-            QLabel#metric { font-size: 25pt; font-weight: 600; color: #50ddc4; }
-            QLabel#alert { background: #29313a; border-radius: 6px; padding: 9px; color: #ffd58a; }
-            QPushButton { background: #23384a; border: 1px solid #39536a; border-radius: 5px; padding: 7px 11px; }
-            QPushButton:hover { background: #315069; } QPushButton:disabled { color: #637383; background: #17232e; }
-            QPushButton#danger { background: #8e3545; border-color: #c05465; }
-            QLineEdit, QSpinBox, QComboBox { background: #192a38; padding: 5px; border: 1px solid #395064; border-radius: 4px; }
-            QPlainTextEdit, QTableWidget { background: #0b131d; border: 1px solid #2b4052; gridline-color: #233749; font-family: Consolas; }
-            QHeaderView::section { background: #223647; padding: 5px; border: none; }
-        ''')
+        self.base_stylesheet = '''
+            QMainWindow, QWidget { background: #F0EEDC; color: #262626; font: 10pt "Segoe UI"; }
+            QLabel#title { font-size: 18pt; font-weight: 700; color: #3C4D0B; }
+            QGroupBox { border: 1px solid #B7B7B7; border-radius: 9px; margin-top: 14px; padding: 12px 8px 8px; }
+            QGroupBox::title { subcontrol-origin: margin; left: 12px; color: #3C4D0B; }
+            QLabel#metric { font-size: 25pt; font-weight: 600; color: #2F6F73; }
+            QLabel#alert { background: #FBF0D7; border-radius: 6px; padding: 9px; color: #262626; }
+            QPushButton { background: #DDE3C2; color: #3C4D0B; border: 1px solid #5A7411; border-radius: 5px; padding: 7px 11px; }
+            QPushButton:hover { background: #5A7411; color: #FFFFFF; }
+            QPushButton:pressed { background: #3C4D0B; color: #FFFFFF; }
+            QPushButton:disabled { color: #262626; background: #F0EEDC; border-color: #B7B7B7; }
+            QPushButton#danger { background: #C1502E; color: #FFFFFF; border-color: #C1502E; }
+            QPushButton#danger:hover { background: #F8ECE4; color: #C1502E; }
+            QLineEdit, QSpinBox, QComboBox { background: #FFFFFF; padding: 5px; border: 1px solid #B7B7B7; border-radius: 4px; selection-background-color: #2F6F73; selection-color: #FFFFFF; }
+            QComboBox QAbstractItemView { background: #FFFFFF; selection-background-color: #DDE3C2; selection-color: #3C4D0B; }
+            QPlainTextEdit, QTableWidget { background: #FFFFFF; color: #262626; border: 1px solid #B7B7B7; gridline-color: #DDE3C2; font-family: Consolas; selection-background-color: #E7F0F0; selection-color: #262626; }
+            QHeaderView::section { background: #DDE3C2; color: #3C4D0B; padding: 5px; border: none; }
+            QCheckBox::indicator { width: 15px; height: 15px; border: 1px solid #5A7411; border-radius: 3px; background: #FFFFFF; }
+            QCheckBox::indicator:checked { background: #5A7411; }
+            QScrollArea { border: none; }
+            QTabBar::tab { background: #DDE3C2; color: #3C4D0B; padding: 14px 9px; border: 1px solid #B7B7B7; }
+            QTabBar::tab:selected { background: #2F6F73; color: #FFFFFF; }
+        '''
+        self.theme_tabs.currentChanged.connect(self.set_theme)
+        self.set_theme(0)
         self.refresh_ports()
         self.reset_values()
         self.timer = QtCore.QTimer(self)
@@ -204,6 +334,40 @@ class Panel(W.QMainWindow):
         if demo:
             self.link.setText('DEMO · DATOS FICTICIOS')
             self.connect_button.setEnabled(False)
+
+    def set_theme(self, index):
+        self.dark = index == 1
+        stylesheet = self.base_stylesheet
+        if self.dark:
+            stylesheet = re.sub(r'#[0-9A-F]{6}', lambda match: theme_color(match[0], True), stylesheet)
+            stylesheet += """
+                QPushButton:hover, QPushButton:pressed { color: #FFFFFF; }
+                QPushButton#danger { background: #8B3C2C; color: #FFFFFF; border-color: #F0A083; }
+                QPushButton#danger:hover { background: #A14E39; color: #FFFFFF; }
+                QTabBar::tab:selected { background: #2F6F73; color: #FFFFFF; }
+            """
+        self.setStyleSheet(stylesheet)
+        self.output_plot.dark = self.dark
+        self.output_plot.update()
+        self.refresh_alert_style()
+        self.update_matrix()
+        for row in range(self.table.rowCount()):
+            for col in range(self.table.columnCount()):
+                item = self.table.item(row, col)
+                if item is not None:
+                    state = item.data(QtCore.Qt.ItemDataRole.UserRole + 1)
+                    item.setForeground(QtGui.QColor(self.state_color(state == 'ON')))
+
+    def state_color(self, active):
+        if self.dark:
+            return '#DDE3C2' if active else '#DCE7EF'
+        return '#3C4D0B' if active else '#262626'
+
+    def refresh_alert_style(self):
+        if self.alert.property('fault'):
+            background = theme_color('#F8ECE4', self.dark)
+            foreground = theme_color('#C1502E', self.dark)
+            self.alert.setStyleSheet(f'background: {background}; color: {foreground}; padding: 9px;')
 
     def button(self, layout, text, callback, name=''):
         btn = W.QPushButton(text)
@@ -224,14 +388,16 @@ class Panel(W.QMainWindow):
         self.console.appendPlainText(time.strftime('%H:%M:%S') + '  ' + text)
 
     def reset_values(self):
+        self.output_voltage = None
+        self.output_plot.clear()
         self.cell_states.clear()
         self.last_measurement = 0
         self.confirmed_mode = 'Desconocido'
         self.mode.setText('Modo confirmado: desconocido')
         self.controller_state.setText('Estado del controlador: desconocido')
-        self.scan.setText('Barrido: sin datos · valores CELL_NEG (no tensión individual de celda)')
+        self.scan.setText('Barrido: sin datos · valores CELL_NEG')
         for key, value in self.values.items():
-            value.setText('— ' + ('A' if key in ('charge', 'discharge') else 'V'))
+            value.setText('— ' + ('A' if key == 'discharge' else 'V'))
         for row in range(4):
             for col in range(9):
                 self.table.setItem(row, col, W.QTableWidgetItem(f'B{row + 1}' if col == 0 else '—'))
@@ -336,9 +502,9 @@ class Panel(W.QMainWindow):
                 or (self.pending is not None and self.pending[0] not in read_only)
                 or any(command not in read_only for command in self.queue))
 
-    @staticmethod
-    def color_matrix_button(button, active):
-        style = 'background: #176b59; border-color: #50ddc4; color: white;' if active else ''
+    def color_matrix_button(self, button, active):
+        style = ('background: #5A7411; border-color: #DDE3C2; color: #FFFFFF;' if self.dark else
+                 'background: #5A7411; border-color: #3C4D0B; color: #FFFFFF;') if active else ''
         if button.styleSheet() != style:
             button.setStyleSheet(style)
 
@@ -365,6 +531,8 @@ class Panel(W.QMainWindow):
 
     def parse_line(self, line):
         text = normalized(line.strip())
+        if text.startswith(('procesando:', 'suma de tension de los bancos:')):
+            self.output_voltage = None
         if text in ('balanceitor conectado', 'cell controller ready'):
             self.initialized = False
             self.reset_values()
@@ -372,7 +540,8 @@ class Panel(W.QMainWindow):
             self.controller_state.setText('Estado del controlador: FALLA')
             self.confirmed_mode = 'Desconocido'
             self.alert.setText(line)
-            self.alert.setStyleSheet('background: #762c3b; color: white; padding: 9px;')
+            self.alert.setProperty('fault', True)
+            self.refresh_alert_style()
         if 'ok: modo manual' in text:
             self.confirmed_mode = 'Manual'
         elif 'ok: automatico solicitado' in text:
@@ -393,12 +562,17 @@ class Panel(W.QMainWindow):
         self.mode.setText('Modo confirmado: ' + self.confirmed_mode)
         patterns = [('sum', r'suma de tension de los bancos: (\d+) mv'),
                     ('out', r'tension en la salida por ley de ohm: (\d+) mv'),
-                    ('charge', r'corriente de carga: (\d+) ma'),
                     ('discharge', r'corriente de descarga: (\d+) ma')]
         for key, pattern in patterns:
             match = re.fullmatch(pattern, text)
             if match:
-                self.values[key].setText(f'{int(match[1]) / 1000:.3f} ' + ('A' if key in ('charge', 'discharge') else 'V'))
+                value = int(match[1]) / 1000
+                self.values[key].setText(f'{value:.3f} ' + ('A' if key == 'discharge' else 'V'))
+                if key == 'out':
+                    self.output_voltage = value
+                elif key == 'discharge' and self.output_voltage is not None:
+                    self.output_plot.add_sample(self.output_voltage, value)
+                    self.output_voltage = None
                 self.last_measurement = time.monotonic()
         match = re.fullmatch(r'banco (\d+): (\d+) mv', text)
         if match and 1 <= int(match[1]) <= 4:
@@ -419,7 +593,7 @@ class Panel(W.QMainWindow):
                 item = self.table.item(row, int(cell) + 1)
                 item.setData(QtCore.Qt.ItemDataRole.UserRole + 1, state.upper())
                 item.setText(f'{item.data(QtCore.Qt.ItemDataRole.UserRole) or "—"} · {state.upper()}')
-                item.setForeground(QtGui.QColor('#50ddc4' if state == 'on' else '#90a9bc'))
+                item.setForeground(QtGui.QColor(self.state_color(state == 'on')))
         if text.startswith('barrido cell_neg:'):
             self.scan.setText(line + ' · antigüedad informada por STM32 al consultar')
 
@@ -481,7 +655,7 @@ class Panel(W.QMainWindow):
         if command == 'medir':
             lines = [f'Suma de tensión de los bancos: {int(14500 + 100 * math.sin(now))} mV',
                      'Tensión en la salida por ley de ohm: 14210 mV',
-                     'Corriente de carga: 0 mA', 'Corriente de descarga: 1421 mA',
+                     'Corriente de descarga: 1421 mA',
                      'Barrido CELL_NEG: ultimo barrido realizado hace 180 ms']
             for bank in range(1, 5):
                 lines.append(f'Banco {bank}: {3600 + bank * 10} mV')
@@ -500,6 +674,8 @@ class Panel(W.QMainWindow):
             lines = ['OK']
         elif command.startswith('init'):
             lines = ['OK: matriz configurada']
+        elif re.fullmatch(r'activar descarga [0-9]+', command):
+            lines = ['OK: circuito activo en DESCARGA']
         elif command == 'prueba':
             lines = ['OK: modo PRUEBA, sin chequeos electricos']
         elif command == 'manual':
