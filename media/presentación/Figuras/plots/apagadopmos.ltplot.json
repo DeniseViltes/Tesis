@@ -46,11 +46,11 @@
       "panel": 0,
       "signals": [
         [
-          1,
+          0,
           3
         ],
         [
-          6,
+          7,
           1
         ]
       ]
@@ -59,11 +59,11 @@
       "panel": 1,
       "signals": [
         [
-          3,
+          2,
           3
         ],
         [
-          5,
+          4,
           1
         ]
       ]
@@ -152,7 +152,7 @@
     }
   ],
   "curve_style": {
-    "color": "#f0c05a",
+    "color": "#d94f70",
     "linewidth": 2.5,
     "linestyle": "-",
     "marker": null,
@@ -161,29 +161,39 @@
   },
   "curve_color_custom": true,
   "style_cache": {
-    "('PANEL', 0, 'DSCOL', 1, 3)": {
-      "color": "#5A7411",
+    "('PANEL', 0, 'DSCOL', 0, 3)": {
+      "color": [
+        0.35294117647058826,
+        0.4549019607843137,
+        0.06666666666666667,
+        1.0
+      ],
       "linestyle": "-",
       "linewidth": 2.5,
-      "marker": "None",
+      "marker": "",
       "markersize": 5.0,
-      "markerfacecolor": "#5A7411",
-      "markeredgecolor": "#5A7411",
-      "alpha": 1.0,
+      "markerfacecolor": "#5a7411ff",
+      "markeredgecolor": "#5a7411ff",
+      "alpha": null,
       "visible": true
     },
-    "('PANEL', 0, 'DSCOL', 6, 1)": {
-      "color": "#C1502E",
+    "('PANEL', 0, 'DSCOL', 7, 1)": {
+      "color": [
+        0.9411764705882353,
+        0.7529411764705882,
+        0.35294117647058826,
+        1.0
+      ],
       "linestyle": "-",
       "linewidth": 2.5,
-      "marker": "None",
+      "marker": "",
       "markersize": 5.0,
-      "markerfacecolor": "#C1502E",
-      "markeredgecolor": "#C1502E",
-      "alpha": 1.0,
+      "markerfacecolor": "#7bc4c4ff",
+      "markeredgecolor": "#7bc4c4ff",
+      "alpha": null,
       "visible": true
     },
-    "('PANEL', 1, 'DSCOL', 3, 3)": {
+    "('PANEL', 1, 'DSCOL', 2, 3)": {
       "color": [
         0.1843137254901961,
         0.43529411764705883,
@@ -199,19 +209,14 @@
       "alpha": 1.0,
       "visible": true
     },
-    "('PANEL', 1, 'DSCOL', 5, 1)": {
-      "color": [
-        0.9411764705882353,
-        0.7529411764705882,
-        0.35294117647058826,
-        1.0
-      ],
+    "('PANEL', 1, 'DSCOL', 4, 1)": {
+      "color": "#d94f70",
       "linestyle": "-",
       "linewidth": 2.5,
       "marker": "None",
       "markersize": 5.0,
-      "markerfacecolor": "#f0c05aff",
-      "markeredgecolor": "#f0c05aff",
+      "markerfacecolor": "#d94f70ff",
+      "markeredgecolor": "#d94f70ff",
       "alpha": 1.0,
       "visible": true
     }
@@ -241,7 +246,7 @@
         0,
         3
       ],
-      "name": "$V_{GS}$ N-MOSFET medido"
+      "name": "$V_{GS}$ P-MOSFET medido"
     },
     {
       "key": [

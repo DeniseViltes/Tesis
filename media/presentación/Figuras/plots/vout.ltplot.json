@@ -10,8 +10,8 @@
     "subplot_layout": "1x1",
     "subplot_titles": "",
     "manual_panels": false,
-    "x_scale": "x1",
-    "x_signal": "col_1",
+    "x_scale": "x1e3",
+    "x_signal": null,
     "y_scale_index": 0,
     "use_y2": false,
     "y2_signal": null,
@@ -31,11 +31,11 @@
   "selected_signals": [
     {
       "dataset": 0,
-      "column": 2
+      "column": 1
     },
     {
       "dataset": 0,
-      "column": 3
+      "column": 2
     }
   ],
   "panel_assignments": [],
@@ -66,26 +66,52 @@
   },
   "curve_color_custom": false,
   "style_cache": {
-    "('DSCOL', 0, 2)": {
-      "color": "#5A7411",
+    "('DSCOL', 0, 1)": {
+      "color": [
+        0.35294117647058826,
+        0.4549019607843137,
+        0.06666666666666667,
+        1.0
+      ],
       "linestyle": "-",
-      "linewidth": 2.5,
-      "marker": "None",
+      "linewidth": 1.0,
+      "marker": "",
       "markersize": 5.0,
-      "markerfacecolor": "#5A7411",
-      "markeredgecolor": "#5A7411",
-      "alpha": 1.0,
+      "markerfacecolor": "#5a7411ff",
+      "markeredgecolor": "#5a7411ff",
+      "alpha": null,
       "visible": true
     },
-    "('DSCOL', 0, 3)": {
-      "color": "#C1502E",
+    "('DSCOL', 0, 2)": {
+      "color": [
+        0.1843137254901961,
+        0.43529411764705883,
+        0.45098039215686275,
+        1.0
+      ],
       "linestyle": "-",
-      "linewidth": 2.5,
-      "marker": "None",
+      "linewidth": 1.0,
+      "marker": "",
       "markersize": 5.0,
-      "markerfacecolor": "#C1502E",
-      "markeredgecolor": "#C1502E",
-      "alpha": 1.0,
+      "markerfacecolor": "#c1502eff",
+      "markeredgecolor": "#c1502eff",
+      "alpha": null,
+      "visible": true
+    },
+    "('OP', 0, '-', 1, 3)": {
+      "color": [
+        0.8509803921568627,
+        0.30980392156862746,
+        0.4392156862745098,
+        1.0
+      ],
+      "linestyle": "-",
+      "linewidth": 3.0,
+      "marker": "",
+      "markersize": 5.0,
+      "markerfacecolor": "#d94f70ff",
+      "markeredgecolor": "#d94f70ff",
+      "alpha": null,
       "visible": true
     }
   },
@@ -96,7 +122,7 @@
         0,
         1
       ],
-      "name": "[A.csv] col_1"
+      "name": "$Out_+$"
     },
     {
       "key": [
@@ -104,7 +130,7 @@
         0,
         2
       ],
-      "name": "$Out_+$"
+      "name": "$Out_-$"
     },
     {
       "key": [

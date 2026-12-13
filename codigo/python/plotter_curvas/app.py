@@ -4,15 +4,16 @@ import shutil
 import ast
 import numpy as np
 import pickle
-from PyQt6.QtCore import Qt, QPoint
+from PyQt6.QtCore import Qt, QPoint, QSignalBlocker, pyqtSignal
 from PyQt6.QtGui import QCursor
 from PyQt6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QFileDialog, QVBoxLayout, QHBoxLayout,
     QPushButton, QLabel, QComboBox, QMessageBox, QLineEdit, QGroupBox, QFormLayout, QFrame, QScrollArea, QColorDialog,
-    QListWidget, QListWidgetItem, QCheckBox, QDialog, QDialogButtonBox, QTabWidget
+    QListWidget, QListWidgetItem, QCheckBox, QDialog, QDialogButtonBox, QTabWidget, QGridLayout
 )
 import json
 import matplotlib as mpl
+from matplotlib.patheffects import Normal
 from matplotlib.backends.backend_qtagg import FigureCanvasQTAgg as FigureCanvas
 from matplotlib.backends.backend_qtagg import NavigationToolbar2QT as NavigationToolbar
 from matplotlib.figure import Figure
@@ -43,6 +44,12 @@ class FloatingCoords(QFrame):
 
 
 class MplCanvas(FigureCanvas):
+    before_draw = pyqtSignal()
+
+    def draw(self):
+        self.before_draw.emit()
+        super().draw()
+
     def __init__(self):
         fig = Figure()
         super().__init__(fig)
@@ -321,6 +328,16 @@ class MainWindow(QMainWindow):
         controls.addWidget(grp_opts)
         grp_style = QGroupBox("Estilo de curvas")
         form_s = QFormLayout(grp_style)
+        self.style_target = QComboBox()
+        self.style_target.setSizeAdjustPolicy(QComboBox.SizeAdjustPolicy.AdjustToMinimumContentsLengthWithIcon)
+        self.style_target.setMinimumContentsLength(12)
+        self.style_target.addItem("Todas las curvas")
+        self.style_target.currentIndexChanged.connect(self._sync_style_ui_from_curve)
+        self.palette_grid = QGridLayout()
+        self.swap_colors = QCheckBox("Intercambiar si ya está en uso")
+        self.swap_colors.setChecked(True)
+        self.swap_colors.setToolTip("Si varias curvas usan el color elegido, se intercambia con la primera.")
+        self._update_palette()
 
         self.btn_color = QPushButton("Color…")
         self.btn_color.clicked.connect(self.edit_color)
@@ -342,6 +359,9 @@ class MainWindow(QMainWindow):
         btn_load = QPushButton("Cargar preset…")
         btn_load.clicked.connect(self.load_preset)
 
+        form_s.addRow("Aplicar a:", self.style_target)
+        form_s.addRow("Paleta:", self.palette_grid)
+        form_s.addRow(self.swap_colors)
         form_s.addRow("Color:", self.btn_color)
         form_s.addRow("Línea:", self.cmb_ls)
         form_s.addRow("Marcador:", self.cmb_marker)
@@ -390,6 +410,7 @@ class MainWindow(QMainWindow):
         # Plot panel
         plot_panel = QVBoxLayout()
         self.canvas = MplCanvas()
+        self.canvas.before_draw.connect(self._sync_curve_artists)
         self.toolbar = NavigationToolbar(self.canvas, self)
         plot_panel.addWidget(self.toolbar)
         plot_panel.addWidget(self.canvas)
@@ -444,6 +465,7 @@ class MainWindow(QMainWindow):
     def _on_theme_changed(self, *_):
         """Descarta colores automáticos anteriores y aplica la nueva paleta."""
         self._theme_change_pending = True
+        self._update_palette()
         self._replot_if_data_loaded()
 
     def _refresh_x_signal_combo(self):
@@ -1139,7 +1161,7 @@ class MainWindow(QMainWindow):
 
             if not st:
                 continue
-            use_color = allow_color
+            use_color = allow_color or st is not self._curve_style
             if st is self._curve_style and not self._curve_color_custom:
                 use_color = False
             self._apply_style_dict_to_line(line, st, allow_color=use_color)
@@ -1369,6 +1391,7 @@ class MainWindow(QMainWindow):
                 widget.blockSignals(True)
             try:
                 self.cmb_theme.setCurrentText(controls.get("theme", "ggplot"))
+                self._update_palette()
                 self.cmb_mode.setCurrentIndex(int(controls.get("mode", 0)))
                 self.cmb_subplot_layout.setCurrentText(controls.get("subplot_layout", "1x1"))
                 self.chk_manual_panels.setChecked(bool(controls.get("manual_panels", False)))
@@ -1867,7 +1890,7 @@ class MainWindow(QMainWindow):
 
         self.canvas.fig.clear()
         rows, cols = self._subplot_shape()
-        axes_grid = self.canvas.fig.subplots(rows, cols, squeeze=False)
+        axes_grid = self.canvas.fig.subplots(rows, cols, squeeze=False, sharex="col")
         self.axes = list(axes_grid.flat)
         ax1 = self.axes[0]
         self.ax1 = ax1
@@ -1887,7 +1910,10 @@ class MainWindow(QMainWindow):
         for index, ax in enumerate(self.axes):
             if len(self.axes) > 1 and index < len(panel_titles) and panel_titles[index]:
                 ax.set_title(panel_titles[index])
-            ax.set_xlabel(self.xlab.text())
+            if ax.get_subplotspec().is_last_row():
+                ax.set_xlabel(self.xlab.text())
+            else:
+                ax.tick_params(axis="x", which="both", bottom=False, labelbottom=False)
 
         # IMPORTANTE: el usuario pidió sin notación/escala en el label => SOLO el texto del usuario
         for ax in self.axes:
@@ -2123,11 +2149,37 @@ class MainWindow(QMainWindow):
     # -------------------------
     def _save_plot(self, path, **save_options):
         fig = self.canvas.fig
+        # Un panel posterior (incluido twinx) puede tapar la leyenda
+        # del anterior. Mantener el anclaje al eje y dibujarla al final.
+        moved = []
+        text_effects = []
+        is_png = str(path).lower().endswith(".png")
         width, height = fig.get_size_inches()
         try:
             fig.set_size_inches(width * 1.5, height, forward=False)
+            for ax in fig.axes:
+                legend = ax.get_legend()
+                if legend is None:
+                    continue
+                fig.artists.append(legend)
+                moved.append((ax, legend, legend.get_zorder()))
+                ax.legend_ = None
+                legend.set_zorder(float("inf"))
+                # MathText de Matplotlib 3.5 recorta subíndices como
+                # $Out_-$ en Agg. Normal dibuja los glifos como trazados.
+                if is_png:
+                    for text in legend.get_texts():
+                        if "$" in text.get_text() and not text.get_path_effects():
+                            text_effects.append((text, text.get_path_effects()))
+                            text.set_path_effects([Normal()])
             fig.savefig(path, bbox_inches="tight", **save_options)
         finally:
+            for text, effects in text_effects:
+                text.set_path_effects(effects)
+            for ax, legend, zorder in moved:
+                fig.artists.remove(legend)
+                ax.legend_ = legend
+                legend.set_zorder(zorder)
             fig.set_size_inches(width, height, forward=False)
             self.canvas.draw_idle()
 
@@ -2194,9 +2246,61 @@ class MainWindow(QMainWindow):
     # Logica del editor de curvas
     #-------------------------
 
-    def _sync_style_ui_from_curve(self):
+    def _update_palette(self):
+        grid = self.palette_grid
+        while grid.count():
+            grid.takeAt(0).widget().deleteLater()
+        for i, color in enumerate(theme_curve_colors(THEMES[self.cmb_theme.currentText()])):
+            hex_color = mpl.colors.to_hex(color)
+            button = QPushButton()
+            button.setFixedSize(22, 22)
+            button.setToolTip(hex_color)
+            button.setStyleSheet(
+                f"QPushButton {{ background: {hex_color}; border: 1px solid #888; border-radius: 4px; }}"
+                "QPushButton:hover { border: 2px solid black; }")
+            button.clicked.connect(lambda _, c=hex_color: self._set_curve_color(c))
+            grid.addWidget(button, i // 6, i % 6)
+
+    def _target_line(self):
+        index = self.style_target.currentIndex() - 1
+        return self.lines[index] if 0 <= index < len(self.lines) else None
+
+    def _sync_curve_artists(self):
+        # El editor de Matplotlib llama a canvas.draw() al aplicar los cambios.
+        # Actualizar en el lugar conserva la posición arrastrada y los eventos.
+        for artist, line in self.leg_map.items():
+            artist.set_alpha(1.0 if line.get_visible() else 0.25)
+            if isinstance(artist, mpl.lines.Line2D):
+                for prop in ("color", "linewidth", "linestyle", "marker", "markersize",
+                             "markerfacecolor", "markeredgecolor", "markeredgewidth"):
+                    value = getattr(line, "get_" + prop)()
+                    getattr(artist, "set_" + prop)(value)
+            else:
+                artist.set_text(line.get_label())
+        labels = tuple(line.get_label() for line in self.lines)
+        if labels != getattr(self, "_style_labels", None):
+            first_plot = labels and not getattr(self, "_style_labels", ())
+            self._style_labels = labels
+            combo = self.style_target
+            with QSignalBlocker(combo):
+                index = combo.currentIndex()
+                combo.clear()
+                combo.addItem("Todas las curvas")
+                combo.addItems([f"{i}. {label}" for i, label in enumerate(labels, 1)])
+                combo.setCurrentIndex(1 if first_plot else min(index, len(labels)))
+        self._sync_style_ui_from_curve()
+
+    def _sync_style_ui_from_curve(self, *_):
         """Actualiza los controles UI según el estilo guardado actual."""
         st = self._curve_style or {}
+        line = self._target_line()
+        self.swap_colors.setEnabled(line is not None)
+        if line is not None:
+            st = {"linestyle": line.get_linestyle(), "marker": line.get_marker(),
+                  "linewidth": line.get_linewidth(), "color": line.get_color()}
+        color = st.get("color")
+        self.btn_color.setText(f"Color…  {mpl.colors.to_hex(color)}" if color is not None else "Color…")
+        blockers = [QSignalBlocker(self.cmb_ls), QSignalBlocker(self.cmb_marker)]
 
         ls = st.get("linestyle", "-")
         mk = st.get("marker", None)
@@ -2210,49 +2314,53 @@ class MainWindow(QMainWindow):
         if mk_txt in [self.cmb_marker.itemText(i) for i in range(self.cmb_marker.count())]:
             self.cmb_marker.setCurrentText(mk_txt)
 
-        self.spin_lw.setText(str(lw))
+        if not self.spin_lw.hasFocus():
+            self.spin_lw.setText(str(lw))
 
     def edit_color(self):
         c = QColorDialog.getColor(parent=self)
         if not c.isValid():
             return
-        self._curve_style["color"] = c.name()
-        self._curve_color_custom = True
+        self._set_curve_color(c.name(), swap=False)
 
-        if self.lines:
-            allow_color = self.cmb_mode.currentIndex() == 0
-            for line in self.lines:
-                self._apply_style_dict_to_line(line, self._curve_style, allow_color=allow_color)
-
-        self._style_cache = {}
-        self.refresh_legend()
-        self.canvas.draw_idle()
+    def _set_curve_color(self, color, swap=True):
+        target = self._target_line()
+        if target is None:
+            self._curve_style["color"] = color
+            self._curve_color_custom = True
+        elif swap and self.swap_colors.isChecked():
+            for other in self.lines:
+                if other is not target and mpl.colors.to_hex(other.get_color()) == color:
+                    other.set_color(target.get_color())
+                    self._sync_marker_color_to_line(other)
+                    break
+        for line in self.lines if target is None else [target]:
+            line.set_color(color)
+            self._sync_marker_color_to_line(line)
         self._capture_line_styles()
+        self.canvas.draw_idle()
 
     def edit_style(self):
-        st = self._curve_style
-
-        st["linestyle"] = self.cmb_ls.currentText()
-
-        mk = self.cmb_marker.currentText()
-        st["marker"] = "None" if mk == "None" else mk
-
-        try:
-            st["linewidth"] = float(self.spin_lw.text().replace(",", "."))
-        except Exception:
-            pass
-
-        self._curve_style = st
-
-        if self.lines:
-            allow_color = self.cmb_mode.currentIndex() == 0
-            for line in self.lines:
-                self._apply_style_dict_to_line(line, st, allow_color=allow_color)
-
-        self._style_cache = {}
-        self.refresh_legend()
-        self.canvas.draw_idle()
+        target = self._target_line()
+        if self.sender() is self.cmb_ls:
+            prop, value = "linestyle", self.cmb_ls.currentText()
+        elif self.sender() is self.cmb_marker:
+            prop, value = "marker", self.cmb_marker.currentText()
+        else:
+            try:
+                prop, value = "linewidth", float(self.spin_lw.text().replace(",", "."))
+                if not np.isfinite(value) or value < 0:
+                    return
+            except ValueError:
+                return
+        if target is None:
+            self._curve_style[prop] = value
+        for line in self.lines if target is None else [target]:
+            getattr(line, "set_" + prop)(value)
+            if prop == "marker":
+                self._sync_marker_color_to_line(line)
         self._capture_line_styles()
+        self.canvas.draw_idle()
 
     def save_preset(self):
         p, _ = QFileDialog.getSaveFileName(self, "Guardar preset", "style.json", "JSON (*.json)")
@@ -2261,7 +2369,13 @@ class MainWindow(QMainWindow):
         if not p.lower().endswith(".json"):
             p += ".json"
 
-        data = {"curve": self._curve_style}
+        target = self._target_line()
+        style = self._curve_style
+        if target is not None:
+            style = dict(color=mpl.colors.to_hex(target.get_color()),
+                         linestyle=target.get_linestyle(), linewidth=target.get_linewidth(),
+                         marker=target.get_marker(), markersize=target.get_markersize())
+        data = {"curve": style}
         with open(p, "w", encoding="utf8") as f:
             json.dump(data, f, indent=2)
 
@@ -2273,6 +2387,12 @@ class MainWindow(QMainWindow):
         with open(p, "r", encoding="utf8") as f:
             data = json.load(f)
 
+        target = self._target_line()
+        if target is not None and data.get("curve"):
+            self._apply_style_dict_to_line(target, data["curve"])
+            self._capture_line_styles()
+            self.canvas.draw_idle()
+            return
         self._curve_style = data.get("curve") or self._curve_style
         self._curve_color_custom = bool(
             isinstance(self._curve_style, dict) and self._curve_style.get("color")
@@ -2380,6 +2500,11 @@ Muestra ΔX y ΔY automáticamente<br><br>
 
 <b>Resaltar curva</b><br>
 Doble click sobre una curva<br><br>
+
+<b>Estilo de curvas</b><br>
+Elegí una curva en “Aplicar a” y pulsá un color de la paleta del tema.<br>
+Desactivá “Intercambiar si ya está en uso” para repetir un color.<br>
+Elegí “Todas las curvas” para cambiar un mismo atributo en conjunto.<br><br>
 
 <b>Leyenda interactiva</b><br>
 "Ubicar leyenda automáticamente" busca la zona con menor superposición.<br>

@@ -6,7 +6,7 @@
   ],
   "controls": {
     "theme": "olive_pacoty",
-    "mode": 0,
+    "mode": 1,
     "subplot_layout": "1x1",
     "subplot_titles": "",
     "manual_panels": false,
@@ -52,7 +52,7 @@
   ],
   "curve_style": {
     "color": null,
-    "linewidth": 2.5,
+    "linewidth": 3.0,
     "linestyle": "-",
     "marker": null,
     "alpha": 1.0,
@@ -60,21 +60,26 @@
   },
   "curve_color_custom": false,
   "style_cache": {
-    "('SINGLE', 1)": {
-      "color": "#5A7411",
+    "('DSCOL', 0, 1)": {
+      "color": [
+        0.35294117647058826,
+        0.4549019607843137,
+        0.06666666666666667,
+        1.0
+      ],
       "linestyle": "-",
-      "linewidth": 2.5,
-      "marker": "None",
+      "linewidth": 3.0,
+      "marker": "",
       "markersize": 5.0,
-      "markerfacecolor": "#5A7411",
-      "markeredgecolor": "#5A7411",
-      "alpha": 1.0,
+      "markerfacecolor": "#5a7411ff",
+      "markeredgecolor": "#5a7411ff",
+      "alpha": null,
       "visible": true
     },
     "('Y2', 0, 2)": {
-      "color": "#C1502E",
+      "color": "#c1502e",
       "linestyle": "-",
-      "linewidth": 2.5,
+      "linewidth": 3.0,
       "marker": "None",
       "markersize": 5.0,
       "markerfacecolor": "#C1502E",
@@ -105,6 +110,14 @@
         2
       ],
       "name": "V_{out}"
+    },
+    {
+      "key": [
+        "DSCOL",
+        0,
+        1
+      ],
+      "name": "$V_{out}$"
     }
   ],
   "line_transforms": [
@@ -119,6 +132,35 @@
         "shift_points": 0,
         "dy": 0.0,
         "y_expression": "-curva",
+        "trim_start": 0,
+        "trim_end": 0
+      }
+    },
+    {
+      "key": [
+        "SINGLE",
+        1
+      ],
+      "transform": {
+        "dx": 0.0,
+        "shift_points": 0,
+        "dy": 0.0,
+        "y_expression": "curva",
+        "trim_start": 0,
+        "trim_end": 0
+      }
+    },
+    {
+      "key": [
+        "DSCOL",
+        0,
+        1
+      ],
+      "transform": {
+        "dx": 0.0,
+        "shift_points": 0,
+        "dy": 0.0,
+        "y_expression": "curva",
         "trim_start": 0,
         "trim_end": 0
       }

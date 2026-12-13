@@ -1,6 +1,6 @@
 # Olive + Pacoty-inspired palette | Tesis
 # Curves: olive, rust, teal, purple, mustard, pink, cyan, dark olive
-axes.prop_cycle: cycler('color', ['5A7411', 'C1502E', '2F6F73', '5A5B9F', 'F0C05A', 'D94F70', '7BC4C4', '3C4D0B'])
+axes.prop_cycle: cycler('color', ['5A7411', 'C1502E', '7BC4C4', '2F6F73', 'F0C05A', 'D94F70', '5A5B9F', '3C4D0B'])
 
 # Background and axes
 figure.facecolor: none

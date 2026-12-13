@@ -44,12 +44,14 @@ def use_theme_style(theme: Theme):
     """Carga un estilo base de matplotlib para el tema seleccionado."""
     plt.style.use(theme.plt_style)
 
-def theme_curve_colors(theme: Theme, count: int) -> list[str]:
+def theme_curve_colors(theme: Theme, count: int | None = None) -> list[str]:
     """Devuelve el ciclo de colores real definido por el estilo seleccionado."""
-    if count <= 0:
+    if count is not None and count <= 0:
         return []
     with plt.style.context(theme.plt_style):
         colors = plt.rcParams["axes.prop_cycle"].by_key().get("color", [])
+    if count is None:
+        return list(colors)
     if not colors:
         return []
     return [colors[index % len(colors)] for index in range(count)]
